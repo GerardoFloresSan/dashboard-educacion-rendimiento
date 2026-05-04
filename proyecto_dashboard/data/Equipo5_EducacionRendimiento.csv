@@ -1,0 +1,1351 @@
+ID_Persona,Edad,Sexo,Departamento,Zona,Nivel_Educativo,Tipo_Ocupacion,Horas_Trabajadas_Semana,Ingreso_Mensual,Tiene_Estudios_Adicionales
+1,22,Masculino,Lima,Urbana,Técnico,Informal,43,1035.61,No
+2,61,Femenino,Ayacucho,Rural,Primaria,Informal,15,1758.98,No
+3,56,Femenino,La Libertad,Urbana,Primaria,Desempleado,27,2150.31,Sí
+4,58,Masculino,Ayacucho,Urbana,Secundaria,Formal,27,1536.59,Sí
+5,48,Femenino,Ucayali,Urbana,Técnico,Informal,39,2206.76,No
+6,54,Femenino,La Libertad,Rural,Primaria,Desempleado,6,558.41,No
+7,60,Femenino,Arequipa,Urbana,Universitario,Formal,3,1967.71,Sí
+8,40,Femenino,Cusco,Urbana,Secundaria,Formal,13,1094.67,Sí
+9,55,Masculino,Arequipa,Urbana,Universitario,Formal,37,1738.68,Sí
+10,59,Masculino,Lima,Rural,Secundaria,Informal,45,1323.07,Sí
+11,60,Masculino,Arequipa,Urbana,Técnico,Formal,36,1161.42,Sí
+12,48,Femenino,La Libertad,Rural,Sin estudios,Formal,4,463.17,Sí
+13,26,Femenino,Ucayali,Urbana,Técnico,Formal,48,2473.83,No
+14,24,Femenino,Arequipa,Rural,Técnico,Desempleado,4,1503.19,No
+15,53,Masculino,Arequipa,Urbana,Técnico,Formal,34,1915.72,No
+16,59,Masculino,Arequipa,Rural,Universitario,Formal,3,1468.92,No
+17,58,Femenino,La Libertad,Urbana,Técnico,Informal,6,1407.75,No
+18,60,Femenino,Ayacucho,Rural,Secundaria,Formal,2,610.08,No
+19,28,Masculino,Lima,Urbana,Técnico,Informal,4,804.85,No
+20,31,Femenino,Lima,Urbana,Secundaria,Informal,3,2189.37,Sí
+21,49,Femenino,Lima,Urbana,Secundaria,Formal,42,1758.41,No
+22,21,Femenino,Cusco,Urbana,Primaria,Formal,12,823.54,Sí
+23,40,Masculino,Lima,Urbana,Universitario,Formal,9,2326.16,No
+24,39,Femenino,Lima,Urbana,Secundaria,Formal,14,1255.15,No
+25,23,Masculino,Arequipa,Urbana,Secundaria,Informal,42,2456.02,No
+26,59,Masculino,Ucayali,Rural,Secundaria,Formal,35,590.65,No
+27,21,Femenino,Cusco,Urbana,Secundaria,Desempleado,4,1262.77,No
+28,50,Femenino,Cusco,Urbana,Secundaria,Informal,26,949.75,No
+29,50,Masculino,Ayacucho,Urbana,Universitario,Informal,26,1522.1,No
+30,37,Femenino,Arequipa,Urbana,Primaria,Informal,43,515.9,No
+31,43,Masculino,Cusco,Urbana,Universitario,Formal,41,2319.57,Sí
+32,44,Masculino,Arequipa,Rural,Técnico,Formal,46,992.67,No
+33,48,Masculino,Arequipa,Urbana,Primaria,Informal,7,1974.34,No
+34,52,Masculino,Ayacucho,Urbana,Primaria,Desempleado,1,1726.32,Sí
+35,42,Masculino,Arequipa,Urbana,Secundaria,Formal,42,1448.33,No
+36,62,Masculino,Cusco,Urbana,Secundaria,Informal,19,1499.8,No
+37,49,Femenino,Ayacucho,Urbana,Técnico,Informal,26,1568.73,No
+38,61,Masculino,Ucayali,Urbana,Universitario,Formal,17,1153.41,No
+39,22,Masculino,Cusco,Urbana,Secundaria,Informal,42,1588.09,Sí
+40,32,Femenino,Cusco,Urbana,Secundaria,Formal,22,1234.21,Sí
+41,63,Femenino,Ucayali,Rural,Universitario,Formal,39,736.97,No
+42,40,Femenino,Ayacucho,Rural,Universitario,Formal,46,1077.74,No
+43,49,Femenino,La Libertad,Urbana,Universitario,Informal,29,1985.93,No
+44,62,Masculino,Lima,Rural,Técnico,Formal,34,395.16,No
+45,40,Masculino,Ucayali,Urbana,Primaria,Desempleado,23,622.8,Sí
+46,19,Masculino,Cusco,Urbana,Técnico,Formal,31,534.25,No
+47,20,Femenino,Lima,Rural,Secundaria,Formal,33,1177.93,No
+48,38,Femenino,Ucayali,Rural,Técnico,Formal,29,1447.15,No
+49,41,Masculino,Ayacucho,Rural,Secundaria,Informal,39,1440.08,No
+50,45,Masculino,Arequipa,Rural,Secundaria,Informal,21,1017.06,Sí
+51,56,Masculino,La Libertad,Rural,Secundaria,Informal,8,1007.96,No
+52,35,Masculino,Cusco,Rural,Secundaria,Formal,22,1125.34,No
+53,62,Masculino,Lima,Urbana,Secundaria,Informal,22,2561.84,No
+54,24,Femenino,Ayacucho,Urbana,Sin estudios,Formal,2,1245.69,No
+55,43,Masculino,Ayacucho,Urbana,Primaria,Informal,8,745.6,Sí
+56,42,Masculino,Ayacucho,Rural,Secundaria,Desempleado,48,1652.08,No
+57,59,Masculino,Ucayali,Urbana,Universitario,Formal,18,832.72,Sí
+58,21,Femenino,Arequipa,Urbana,Técnico,Informal,13,1049.5,Sí
+59,50,Femenino,Ucayali,Urbana,Secundaria,Formal,25,876.07,No
+60,30,Masculino,Ayacucho,Urbana,Universitario,Formal,43,1472.73,Sí
+61,48,Femenino,Ucayali,Urbana,Primaria,Formal,42,2040.64,No
+62,45,Femenino,Arequipa,Urbana,Técnico,Informal,40,2282.61,Sí
+63,64,Masculino,Ayacucho,Rural,Técnico,Informal,29,1774.09,No
+64,43,Femenino,Cusco,Urbana,Universitario,Formal,14,1114.79,Sí
+65,27,Femenino,Arequipa,Urbana,Técnico,Informal,26,569.5,No
+66,47,Femenino,Cusco,Urbana,Secundaria,Informal,28,1271.33,No
+67,44,Masculino,La Libertad,Urbana,Técnico,Formal,10,1798.78,No
+68,50,Femenino,La Libertad,Rural,Técnico,Desempleado,27,283.63,Sí
+69,56,Femenino,Cusco,Rural,Técnico,Informal,15,1704.47,Sí
+70,48,Femenino,La Libertad,Urbana,Primaria,Informal,41,1097.96,No
+71,50,Masculino,La Libertad,Rural,Técnico,Formal,36,1201.73,No
+72,25,Masculino,Cusco,Urbana,Universitario,Desempleado,18,1226.31,No
+73,41,Femenino,Ayacucho,Rural,Universitario,Formal,47,678.04,No
+74,38,Masculino,Lima,Rural,Sin estudios,Informal,42,33.82,No
+75,64,Femenino,Ayacucho,Urbana,Secundaria,Desempleado,0,1846.99,No
+76,50,Masculino,Cusco,Urbana,Técnico,Informal,38,853.63,No
+77,20,Femenino,Ayacucho,Urbana,Secundaria,Formal,14,2586.91,No
+78,59,Masculino,Arequipa,Urbana,Universitario,Informal,14,226.97,Sí
+79,39,Masculino,Ucayali,Urbana,Sin estudios,Informal,29,1003.06,No
+80,41,Masculino,La Libertad,Rural,Técnico,Informal,23,1447.28,No
+81,48,Femenino,Ucayali,Rural,Universitario,Informal,34,1749.44,Sí
+82,28,Masculino,La Libertad,Urbana,Universitario,Formal,36,1880.83,No
+83,49,Masculino,Lima,Urbana,Secundaria,Formal,15,1787.18,No
+84,35,Femenino,Arequipa,Rural,Secundaria,Formal,1,1923.64,No
+85,52,Masculino,Ayacucho,Urbana,Universitario,Informal,28,704.69,Sí
+86,54,Masculino,Arequipa,Rural,Secundaria,Formal,25,2201.52,No
+87,63,Femenino,Ayacucho,Urbana,Secundaria,Formal,26,673.46,Sí
+88,50,Masculino,Arequipa,Urbana,Primaria,Informal,7,1085.49,No
+89,48,Femenino,Arequipa,Urbana,Técnico,Informal,20,1984.29,No
+90,41,Masculino,Cusco,Urbana,Secundaria,Informal,7,974.7,Sí
+91,20,Masculino,Lima,Rural,Universitario,Formal,16,1023.42,No
+92,40,Femenino,Arequipa,Urbana,Técnico,Desempleado,15,2063.86,No
+93,62,Femenino,Cusco,Urbana,Secundaria,Informal,35,771.18,No
+94,53,Masculino,Ucayali,Rural,Primaria,Informal,8,1979.3418184824225,Sí
+95,29,Femenino,La Libertad,Rural,Técnico,Formal,37,1908.5,Sí
+96,59,Femenino,Arequipa,Urbana,Universitario,Informal,33,1643.17,No
+97,60,Masculino,Ayacucho,Urbana,Universitario,Formal,5,2721.6965852252847,No
+98,18,Masculino,La Libertad,Rural,Técnico,Formal,2,1112.58,No
+99,43,Masculino,Lima,Urbana,Universitario,Desempleado,17,233.99,Sí
+100,63,Masculino,Lima,Urbana,Secundaria,Formal,27,1108.96,No
+101,51,Masculino,Arequipa,Urbana,Secundaria,Informal,22,522.71,No
+102,18,Femenino,Ayacucho,Urbana,Técnico,Informal,46,644.9,No
+103,34,Masculino,La Libertad,Rural,Secundaria,Informal,17,1414.37,Sí
+104,49,Masculino,Ucayali,Urbana,Primaria,Formal,23,623.35,No
+105,30,Femenino,Ayacucho,Rural,Universitario,Desempleado,42,1300.92,Sí
+106,41,Femenino,La Libertad,Rural,Primaria,Desempleado,11,1128.43,No
+107,31,Femenino,La Libertad,Urbana,Secundaria,Informal,0,1215.19,No
+108,38,Femenino,Ayacucho,Urbana,Primaria,Informal,36,124.39,Sí
+109,32,Femenino,Ayacucho,Urbana,Universitario,Desempleado,47,2496.68,No
+110,50,Masculino,Ucayali,Urbana,Técnico,Desempleado,41,1931.41,No
+111,56,Masculino,Lima,Urbana,Universitario,Desempleado,26,1211.64,Sí
+112,62,Femenino,Lima,Rural,Técnico,Formal,35,1363.18,No
+113,51,Femenino,Arequipa,Urbana,Secundaria,Formal,0,2288.94,No
+114,52,Femenino,Ucayali,Urbana,Técnico,Formal,13,105.74,No
+115,47,Masculino,Cusco,Urbana,Técnico,Formal,24,1035.55,Sí
+116,26,Masculino,Cusco,Urbana,Técnico,Desempleado,43,682.19,Sí
+117,49,Femenino,Ucayali,Urbana,Secundaria,Desempleado,29,791.41,No
+118,33,Femenino,Ayacucho,Rural,Secundaria,Desempleado,0,1427.1,Sí
+119,25,Femenino,La Libertad,Urbana,Primaria,Informal,13,1365.62,No
+120,42,Femenino,Cusco,Urbana,Universitario,Formal,31,1766.33,No
+121,42,Femenino,Arequipa,Urbana,Secundaria,Formal,23,1436.56,No
+122,58,Masculino,Ayacucho,Rural,Técnico,Formal,29,1393.06,No
+123,19,Masculino,Cusco,Urbana,Universitario,Formal,26,2399.34,No
+124,20,Masculino,La Libertad,Rural,Sin estudios,Desempleado,14,1068.22,Sí
+125,41,Masculino,Arequipa,Rural,Universitario,Formal,20,1525.08,No
+126,50,Masculino,Lima,Urbana,Secundaria,Formal,21,1130.71,No
+127,63,Masculino,La Libertad,Urbana,Secundaria,Informal,9,1153.83,No
+128,23,Masculino,Arequipa,Urbana,Secundaria,Informal,1,1798.7,No
+129,61,Masculino,Lima,Urbana,Secundaria,Formal,41,1021.21,No
+130,46,Femenino,Lima,Urbana,Técnico,Formal,24,1027.65,Sí
+131,36,Masculino,Lima,Rural,Secundaria,Formal,27,1816.79,No
+132,37,Masculino,Arequipa,Urbana,Primaria,Formal,45,2483.41,No
+133,28,Masculino,La Libertad,Rural,Primaria,Formal,17,1336.06,Sí
+134,38,Femenino,Lima,Urbana,Sin estudios,Informal,18,134.76,Sí
+135,23,Masculino,Lima,Urbana,Universitario,Desempleado,39,1420.87,No
+136,30,Masculino,Lima,Rural,Universitario,Informal,42,591.94,Sí
+137,47,Masculino,Ucayali,Rural,Secundaria,Desempleado,30,2206.7,Sí
+138,30,Masculino,Lima,Urbana,Primaria,Informal,15,962.03,Sí
+139,31,Femenino,Cusco,Urbana,Técnico,Informal,2,1173.93,No
+140,38,Femenino,Cusco,Urbana,Universitario,Formal,21,1499.49,Sí
+141,19,Masculino,Ucayali,Urbana,Secundaria,Desempleado,4,1724.47,Sí
+142,26,Masculino,La Libertad,Urbana,Secundaria,Formal,36,2136.14,Sí
+143,50,Masculino,Ayacucho,Urbana,Secundaria,Informal,11,1757.54,Sí
+144,46,Femenino,La Libertad,Urbana,Técnico,Formal,24,1793.36,Sí
+145,57,Masculino,Cusco,Rural,Secundaria,Informal,33,1441.34,Sí
+146,36,Femenino,Ucayali,Urbana,Secundaria,Formal,35,236.11,No
+147,45,Femenino,Lima,Urbana,Primaria,Desempleado,1,2261.41,No
+148,60,Masculino,Ayacucho,Urbana,Secundaria,Informal,47,1597.46,No
+149,48,Masculino,Arequipa,Rural,Técnico,Informal,0,621.4,Sí
+150,58,Femenino,La Libertad,Urbana,Secundaria,Desempleado,22,1014.81,Sí
+151,47,Masculino,Ucayali,Rural,Técnico,Informal,22,1612.22,No
+152,51,Masculino,Cusco,Rural,Secundaria,Informal,19,550.25,No
+153,18,Masculino,Arequipa,Rural,Secundaria,Informal,25,1343.77,No
+154,59,Masculino,Ucayali,Urbana,Universitario,Informal,15,2550.13,Sí
+155,34,Masculino,Cusco,Urbana,Técnico,Desempleado,16,1657.15,No
+156,38,Masculino,Arequipa,Urbana,Secundaria,Formal,8,1609.56,Sí
+157,60,Femenino,Ayacucho,Rural,Secundaria,Informal,4,463.3,Sí
+158,52,Femenino,Cusco,Rural,Primaria,Informal,31,1265.52,No
+159,38,Masculino,La Libertad,Urbana,Universitario,Desempleado,27,1617.72,Sí
+160,47,Femenino,Arequipa,Urbana,Universitario,Desempleado,38,286.77,No
+161,44,Femenino,Ucayali,Urbana,Técnico,Desempleado,9,970.78,No
+162,57,Femenino,Cusco,Urbana,Secundaria,Informal,6,970.82,Sí
+163,39,Femenino,Ayacucho,Rural,Universitario,Formal,14,946.4,No
+164,41,Femenino,La Libertad,Urbana,Secundaria,Formal,18,117.33,Sí
+165,58,Masculino,Arequipa,Urbana,Secundaria,Informal,39,1766.63,No
+166,58,Femenino,La Libertad,Urbana,Secundaria,Desempleado,10,318.32,No
+167,46,Femenino,Lima,Urbana,Técnico,Formal,32,306.84,No
+168,62,Masculino,Ayacucho,Urbana,Primaria,Desempleado,26,867.13,No
+169,30,Masculino,Ayacucho,Rural,Secundaria,Formal,28,712.86,Sí
+170,41,Femenino,Ayacucho,Rural,Universitario,Formal,28,2034.88,No
+171,40,Femenino,Cusco,Rural,Secundaria,Informal,33,1245.62,No
+172,58,Femenino,La Libertad,Urbana,Secundaria,Formal,1,1221.86,No
+173,63,Femenino,Arequipa,Urbana,Técnico,Formal,7,1473.16,No
+174,35,Femenino,Lima,Rural,Universitario,Informal,13,1526.46,No
+175,56,Femenino,Ucayali,Urbana,Secundaria,Desempleado,24,577.0,Sí
+176,22,Femenino,La Libertad,Rural,Primaria,Informal,18,1666.41,No
+177,31,Femenino,Cusco,Urbana,Primaria,Formal,44,1632.56,Sí
+178,57,Masculino,Ucayali,Rural,Universitario,Informal,43,2275.39,No
+179,60,Masculino,Lima,Rural,Secundaria,Informal,30,2516.82,No
+180,33,Femenino,Ayacucho,Urbana,Universitario,Formal,28,2488.0,No
+181,64,Masculino,Ucayali,Urbana,Primaria,Informal,38,1172.15,No
+182,50,Femenino,Ayacucho,Urbana,Secundaria,Formal,28,535.18,No
+183,40,Femenino,Lima,Urbana,Técnico,Desempleado,19,977.41,No
+184,64,Masculino,Ayacucho,Urbana,Universitario,Formal,31,663.3,No
+185,56,Masculino,Lima,Rural,Secundaria,Informal,48,988.56,No
+186,35,Masculino,Cusco,Urbana,Universitario,Formal,34,436.6,No
+187,60,Femenino,Ayacucho,Urbana,Universitario,Desempleado,0,1542.41,No
+188,36,Femenino,Cusco,Urbana,Técnico,Desempleado,49,1161.71,No
+189,39,Femenino,Ucayali,Urbana,Técnico,Informal,6,2044.53,Sí
+190,49,Femenino,Cusco,Rural,Secundaria,Formal,22,1724.7,Sí
+191,61,Femenino,Lima,Urbana,Secundaria,Formal,10,500.58,No
+192,26,Masculino,Cusco,Rural,Sin estudios,Informal,19,1067.68,No
+193,46,Femenino,Arequipa,Urbana,Sin estudios,Formal,44,1725.08,No
+194,26,Femenino,Ayacucho,Urbana,Primaria,Informal,11,957.86,Sí
+195,29,Masculino,Cusco,Rural,Secundaria,Desempleado,19,445.44,Sí
+196,37,Femenino,La Libertad,Urbana,Técnico,Informal,46,965.6,Sí
+197,21,Masculino,Arequipa,Urbana,Universitario,Informal,8,1119.96,No
+198,26,Femenino,Ucayali,Rural,Secundaria,Formal,5,588.64,Sí
+199,51,Masculino,Arequipa,Urbana,Universitario,Desempleado,36,995.93,Sí
+200,44,Masculino,Cusco,Rural,Técnico,Formal,19,715.88,No
+201,64,Masculino,La Libertad,Rural,Secundaria,Desempleado,41,2157.21,No
+202,20,Masculino,Lima,Urbana,Primaria,Informal,19,1824.07,No
+203,24,Masculino,Arequipa,Rural,Técnico,Desempleado,11,732.33,No
+204,59,Femenino,La Libertad,Urbana,Secundaria,Informal,39,819.63,No
+205,29,Femenino,Ucayali,Urbana,Universitario,Informal,25,1287.87,Sí
+206,30,Femenino,Lima,Urbana,Primaria,Formal,47,1453.72,Sí
+207,32,Masculino,Cusco,Urbana,Secundaria,Formal,24,896.0,Sí
+208,50,Femenino,Ucayali,Urbana,Secundaria,Formal,21,1134.05,Sí
+209,19,Femenino,Lima,Rural,Primaria,Informal,3,644.61,Sí
+210,24,Masculino,Ucayali,Urbana,Primaria,Formal,47,794.55,Sí
+211,59,Femenino,La Libertad,Urbana,Primaria,Formal,12,1487.88,No
+212,49,Femenino,Cusco,Urbana,Secundaria,Formal,1,2219.7,Sí
+213,40,Masculino,Lima,Urbana,Universitario,Informal,27,581.52,No
+214,24,Femenino,Ayacucho,Urbana,Primaria,Formal,47,1407.28,No
+215,18,Femenino,Ayacucho,Urbana,Universitario,Formal,14,1180.97,Sí
+216,35,Masculino,La Libertad,Urbana,Secundaria,Informal,47,721.84,No
+217,35,Femenino,Ayacucho,Urbana,Secundaria,Informal,1,836.73,No
+218,59,Femenino,Cusco,Urbana,Primaria,Formal,28,1479.88,No
+219,48,Masculino,Ayacucho,Rural,Primaria,Informal,29,374.98,Sí
+220,35,Masculino,Ayacucho,Rural,Primaria,Formal,5,622.02,No
+221,37,Femenino,Ucayali,Rural,Secundaria,Desempleado,43,1002.33,No
+222,58,Masculino,Arequipa,Rural,Sin estudios,Desempleado,11,778.6,Sí
+223,33,Femenino,Cusco,Urbana,Secundaria,Formal,6,1463.68,No
+224,56,Femenino,La Libertad,Rural,Universitario,Formal,26,872.39,No
+225,35,Femenino,La Libertad,Rural,Técnico,Formal,32,525.81,No
+226,41,Femenino,La Libertad,Urbana,Técnico,Formal,41,1282.76,Sí
+227,48,Masculino,Ucayali,Urbana,Secundaria,Informal,16,1276.25,Sí
+228,39,Femenino,Ucayali,Urbana,Técnico,Informal,25,200.54,No
+229,29,Masculino,Lima,Urbana,Secundaria,Formal,10,2238.47,Sí
+230,31,Femenino,Arequipa,Rural,Universitario,Formal,7,2271.2,No
+231,46,Masculino,Ucayali,Rural,Secundaria,Informal,35,401.63,No
+232,57,Femenino,Ayacucho,Urbana,Primaria,Formal,30,1495.5865660654397,No
+233,35,Femenino,Arequipa,Rural,Primaria,Informal,21,697.81,Sí
+234,53,Femenino,Lima,Rural,Primaria,Formal,45,3064.61,No
+235,32,Masculino,Lima,Urbana,Secundaria,Desempleado,45,1038.17,No
+236,59,Masculino,La Libertad,Urbana,Universitario,Formal,6,1221.32,Sí
+237,41,Femenino,Lima,Urbana,Secundaria,Informal,44,1699.09,No
+238,56,Femenino,La Libertad,Rural,Técnico,Desempleado,28,822.6,Sí
+239,27,Femenino,Arequipa,Urbana,Secundaria,Desempleado,44,2276.01,Sí
+240,43,Femenino,Cusco,Urbana,Secundaria,Desempleado,22,687.97,No
+241,53,Masculino,Ucayali,Urbana,Secundaria,Formal,20,924.55,Sí
+242,47,Masculino,Ayacucho,Rural,Técnico,Desempleado,19,1711.28,No
+243,28,Femenino,La Libertad,Rural,Universitario,Desempleado,22,1913.54,No
+244,58,Masculino,Ayacucho,Rural,Técnico,Informal,45,1427.57,Sí
+245,41,Femenino,Arequipa,Urbana,Universitario,Informal,23,1467.42,No
+246,44,Masculino,Lima,Urbana,Secundaria,Formal,3,345.82,No
+247,64,Femenino,Lima,Urbana,Técnico,Formal,24,1118.53,No
+248,28,Masculino,Cusco,Urbana,Técnico,Informal,1,576.64,No
+249,40,Femenino,Lima,Rural,Universitario,Informal,18,1464.52,No
+250,53,Femenino,Cusco,Rural,Primaria,Formal,36,713.02,Sí
+251,32,Femenino,Cusco,Rural,Secundaria,Informal,38,1256.23,No
+252,36,Femenino,Cusco,Urbana,Primaria,Informal,41,2063.77,Sí
+253,40,Femenino,Lima,Urbana,Técnico,Desempleado,13,1630.41,No
+254,32,Femenino,Ucayali,Urbana,Primaria,Formal,23,593.79,Sí
+255,56,Masculino,Arequipa,Urbana,Secundaria,Informal,41,1001.06,Sí
+256,43,Femenino,Ucayali,Rural,Universitario,Formal,22,2083.39,Sí
+257,60,Femenino,Ucayali,Rural,Universitario,Formal,31,444.15,No
+258,58,Femenino,Cusco,Rural,Secundaria,Desempleado,41,1648.96,No
+259,21,Masculino,Cusco,Urbana,Primaria,Informal,14,1111.32,No
+260,53,Femenino,La Libertad,Rural,Técnico,Informal,20,852.1,No
+261,36,Masculino,La Libertad,Urbana,Técnico,Informal,37,1109.7,No
+262,30,Masculino,Ayacucho,Urbana,Técnico,Formal,26,861.47,No
+263,41,Femenino,La Libertad,Rural,Universitario,Formal,8,1796.27,No
+264,63,Femenino,La Libertad,Rural,Secundaria,Desempleado,4,1569.4,No
+265,56,Masculino,Ucayali,Urbana,Universitario,Informal,1,1392.29,Sí
+266,25,Masculino,Cusco,Urbana,Universitario,Desempleado,43,1045.03,No
+267,46,Femenino,Arequipa,Urbana,Técnico,Informal,1,630.46,No
+268,27,Masculino,Ayacucho,Urbana,Primaria,Informal,6,1690.278651156569,No
+269,27,Femenino,Cusco,Urbana,Primaria,Informal,19,1121.66,No
+270,23,Femenino,Arequipa,Urbana,Primaria,Formal,30,1598.29,No
+271,41,Masculino,Ayacucho,Rural,Técnico,Informal,49,1608.15,Sí
+272,57,Femenino,Arequipa,Urbana,Secundaria,Formal,48,1349.96,No
+273,26,Masculino,Ayacucho,Rural,Técnico,Formal,6,1068.87,No
+274,38,Masculino,Lima,Rural,Secundaria,Formal,47,1173.79,No
+275,41,Masculino,Cusco,Urbana,Primaria,Formal,17,1045.65,Sí
+276,34,Masculino,Cusco,Urbana,Técnico,Informal,8,745.01,Sí
+277,55,Femenino,Ayacucho,Urbana,Secundaria,Informal,41,1243.04,Sí
+278,52,Masculino,Ucayali,Urbana,Universitario,Informal,5,2382.76,No
+279,20,Femenino,La Libertad,Urbana,Universitario,Informal,39,1081.78,No
+280,29,Masculino,La Libertad,Urbana,Primaria,Informal,23,1174.03,No
+281,27,Femenino,Lima,Urbana,Secundaria,Formal,45,1688.04,No
+282,60,Masculino,Lima,Urbana,Técnico,Desempleado,35,1252.78,Sí
+283,25,Masculino,Lima,Rural,Técnico,Informal,18,1952.5,No
+284,43,Femenino,Ucayali,Urbana,Secundaria,Formal,40,1295.77,No
+285,42,Femenino,Ucayali,Urbana,Técnico,Formal,39,860.2,Sí
+286,24,Femenino,Lima,Urbana,Universitario,Informal,31,847.12,Sí
+287,55,Masculino,Cusco,Rural,Secundaria,Formal,22,613.63,No
+288,18,Femenino,Lima,Urbana,Universitario,Desempleado,46,1076.58,No
+289,18,Femenino,Ayacucho,Urbana,Primaria,Informal,9,2103.66,No
+290,57,Femenino,Lima,Rural,Secundaria,Informal,26,1238.24,No
+291,38,Femenino,Lima,Urbana,Primaria,Desempleado,31,856.02,No
+292,23,Femenino,Ayacucho,Urbana,Secundaria,Formal,30,1865.58,No
+293,54,Femenino,Lima,Urbana,Secundaria,Informal,37,1069.05,No
+294,45,Femenino,Lima,Urbana,Universitario,Formal,42,988.59,No
+295,39,Femenino,Arequipa,Rural,Secundaria,Formal,3,2401.47,No
+296,56,Masculino,Ucayali,Urbana,Universitario,Informal,0,1372.63,No
+297,44,Femenino,Cusco,Urbana,Universitario,Informal,30,2231.08,No
+298,48,Femenino,Ucayali,Urbana,Primaria,Formal,4,985.28,No
+299,57,Femenino,La Libertad,Urbana,Universitario,Desempleado,4,162.25,No
+300,37,Femenino,Lima,Urbana,Secundaria,Informal,32,1953.84,No
+301,34,Femenino,Lima,Urbana,Técnico,Desempleado,49,1542.91,No
+302,37,Femenino,Ayacucho,Urbana,Secundaria,Formal,17,1516.98,No
+303,29,Femenino,Lima,Rural,Secundaria,Informal,5,855.93,No
+304,42,Femenino,Arequipa,Urbana,Técnico,Informal,3,1802.2,Sí
+305,34,Femenino,Cusco,Urbana,Secundaria,Desempleado,10,611.97,No
+306,41,Masculino,Lima,Urbana,Secundaria,Desempleado,6,1553.66,No
+307,26,Masculino,Ucayali,Urbana,Técnico,Informal,48,1523.79,No
+308,51,Femenino,La Libertad,Urbana,Universitario,Formal,3,1731.087247075529,Sí
+309,20,Masculino,Lima,Rural,Universitario,Formal,1,2642.1943928464616,No
+310,29,Femenino,Lima,Rural,Secundaria,Desempleado,44,291.8,No
+311,44,Masculino,Lima,Urbana,Secundaria,Formal,19,1247.75,No
+312,28,Femenino,Ayacucho,Urbana,Universitario,Formal,40,2154.16,No
+313,33,Femenino,Arequipa,Rural,Secundaria,Informal,28,510.42,No
+314,25,Femenino,Lima,Urbana,Técnico,Informal,42,790.01,Sí
+315,31,Femenino,Ucayali,Urbana,Secundaria,Formal,10,1856.8,No
+316,32,Femenino,La Libertad,Rural,Primaria,Informal,46,96.83,No
+317,51,Masculino,Cusco,Rural,Secundaria,Formal,10,971.13,Sí
+318,41,Femenino,Ucayali,Rural,Secundaria,Desempleado,20,807.46,No
+319,29,Femenino,Ucayali,Urbana,Secundaria,Formal,3,1944.69,No
+320,55,Masculino,Ayacucho,Urbana,Universitario,Desempleado,25,1654.02,Sí
+321,54,Femenino,Ayacucho,Urbana,Secundaria,Formal,48,2041.71,No
+322,38,Femenino,Arequipa,Urbana,Universitario,Desempleado,2,1641.43,No
+323,61,Femenino,Ucayali,Rural,Secundaria,Informal,38,606.36,No
+324,38,Masculino,Lima,Urbana,Primaria,Informal,28,1265.23,No
+325,50,Masculino,Cusco,Urbana,Universitario,Informal,43,1125.73,No
+326,19,Femenino,Cusco,Urbana,Universitario,Informal,35,1888.01,Sí
+327,56,Femenino,Lima,Rural,Secundaria,Informal,15,1178.51,Sí
+328,45,Femenino,Lima,Rural,Primaria,Desempleado,4,1833.52,Sí
+329,48,Masculino,La Libertad,Urbana,Universitario,Informal,8,1091.71,No
+330,55,Masculino,La Libertad,Urbana,Técnico,Desempleado,41,800.81,Sí
+331,39,Femenino,La Libertad,Urbana,Secundaria,Desempleado,17,1314.2,No
+332,45,Femenino,Ayacucho,Urbana,Técnico,Formal,30,1354.6,No
+333,56,Masculino,Ayacucho,Urbana,Secundaria,Formal,28,1154.93,Sí
+334,60,Femenino,Ayacucho,Urbana,Universitario,Desempleado,35,1481.48,No
+335,46,Femenino,Arequipa,Rural,Universitario,Informal,8,942.6,No
+336,48,Masculino,Cusco,Rural,Primaria,Formal,5,1067.1,No
+337,42,Masculino,Cusco,Rural,Universitario,Desempleado,17,1696.05,Sí
+338,46,Masculino,Arequipa,Urbana,Secundaria,Desempleado,40,1132.66,No
+339,58,Masculino,Lima,Urbana,Primaria,Informal,5,999.84,No
+340,42,Masculino,Lima,Urbana,Técnico,Informal,3,1404.9,Sí
+341,48,Masculino,Arequipa,Urbana,Secundaria,Informal,8,724.24,No
+342,33,Femenino,Ayacucho,Urbana,Universitario,Desempleado,20,573.94,No
+343,22,Masculino,Arequipa,Rural,Universitario,Formal,32,1257.48,No
+344,60,Femenino,Lima,Urbana,Técnico,Desempleado,2,733.29,No
+345,33,Femenino,La Libertad,Urbana,Secundaria,Informal,17,1767.45,No
+346,18,Masculino,Cusco,Urbana,Sin estudios,Informal,11,1508.99,No
+347,21,Femenino,Cusco,Urbana,Universitario,Formal,24,1639.4,No
+348,52,Femenino,Arequipa,Rural,Universitario,Formal,15,929.4,No
+349,42,Masculino,Ucayali,Rural,Universitario,Informal,16,414.41386689197617,No
+350,57,Femenino,Arequipa,Urbana,Universitario,Desempleado,28,2169.86,Sí
+351,24,Masculino,Lima,Rural,Sin estudios,Informal,43,760.8,No
+352,43,Masculino,Cusco,Urbana,Universitario,Formal,23,1182.68,Sí
+353,60,Femenino,La Libertad,Urbana,Primaria,Formal,45,1163.02,No
+354,52,Masculino,Lima,Urbana,Técnico,Formal,4,1548.13,No
+355,21,Femenino,La Libertad,Urbana,Secundaria,Informal,40,1286.04,Sí
+356,28,Femenino,La Libertad,Urbana,Técnico,Informal,40,2636.81,No
+357,64,Masculino,Ucayali,Urbana,Técnico,Informal,49,2011.53,Sí
+358,37,Femenino,Cusco,Urbana,Secundaria,Desempleado,9,1904.26,Sí
+359,64,Femenino,Ucayali,Rural,Sin estudios,Formal,1,1400.81,No
+360,20,Femenino,Arequipa,Urbana,Secundaria,Formal,48,580.25,No
+361,59,Femenino,Ucayali,Rural,Secundaria,Formal,10,1752.46,Sí
+362,34,Femenino,Lima,Urbana,Sin estudios,Informal,15,395.87,No
+363,59,Masculino,Arequipa,Urbana,Sin estudios,Formal,2,1009.61,Sí
+364,24,Femenino,Ucayali,Rural,Secundaria,Formal,23,377.58,No
+365,52,Masculino,Cusco,Rural,Secundaria,Informal,43,1706.24,Sí
+366,49,Masculino,Lima,Rural,Primaria,Informal,7,1959.09,Sí
+367,22,Masculino,La Libertad,Urbana,Secundaria,Formal,37,1143.83,Sí
+368,52,Masculino,Ayacucho,Rural,Secundaria,Desempleado,25,1226.96,Sí
+369,41,Femenino,Ucayali,Urbana,Secundaria,Formal,23,578.44,No
+370,37,Femenino,Cusco,Rural,Técnico,Formal,29,1638.58,No
+371,59,Masculino,Arequipa,Rural,Secundaria,Formal,16,1043.09,No
+372,63,Masculino,La Libertad,Urbana,Secundaria,Informal,13,2007.72,Sí
+373,33,Masculino,Ucayali,Rural,Técnico,Informal,39,1798.85,Sí
+374,40,Femenino,La Libertad,Rural,Técnico,Informal,49,815.27,No
+375,34,Femenino,Ayacucho,Rural,Secundaria,Informal,37,2495.02,Sí
+376,64,Masculino,Lima,Urbana,Técnico,Informal,12,189.32,Sí
+377,47,Femenino,Arequipa,Urbana,Secundaria,Informal,29,1101.61,No
+378,60,Masculino,Ayacucho,Rural,Secundaria,Desempleado,10,2862.46,Sí
+379,25,Femenino,Cusco,Urbana,Secundaria,Formal,0,2320.94,No
+380,52,Femenino,Arequipa,Urbana,Técnico,Desempleado,17,1187.9,No
+381,36,Femenino,Ucayali,Rural,Secundaria,Formal,38,1003.1,Sí
+382,46,Femenino,Ayacucho,Urbana,Universitario,Informal,7,1638.31,Sí
+383,19,Femenino,Ayacucho,Urbana,Universitario,Formal,35,959.82,No
+384,34,Masculino,Lima,Urbana,Secundaria,Informal,15,888.42,No
+385,40,Femenino,La Libertad,Urbana,Primaria,Desempleado,29,1029.75,Sí
+386,39,Masculino,Arequipa,Urbana,Secundaria,Formal,12,1162.9,No
+387,56,Femenino,Ucayali,Urbana,Técnico,Informal,20,1373.27,Sí
+388,45,Femenino,Ucayali,Urbana,Secundaria,Informal,17,2698.96,No
+389,19,Masculino,Cusco,Urbana,Secundaria,Informal,14,291.94,No
+390,53,Masculino,La Libertad,Urbana,Universitario,Informal,2,1423.95,No
+391,30,Femenino,Cusco,Urbana,Secundaria,Formal,5,527.66,No
+392,22,Masculino,Cusco,Rural,Secundaria,Formal,27,1581.58,No
+393,49,Femenino,Arequipa,Urbana,Universitario,Desempleado,12,1120.29,No
+394,42,Femenino,Ucayali,Urbana,Secundaria,Formal,0,106.75,No
+395,41,Femenino,La Libertad,Urbana,Secundaria,Formal,47,663.85,No
+396,43,Masculino,La Libertad,Urbana,Sin estudios,Formal,17,777.91,No
+397,24,Masculino,Arequipa,Urbana,Primaria,Informal,45,406.87,No
+398,44,Femenino,Ucayali,Urbana,Secundaria,Informal,28,2193.95,Sí
+399,37,Femenino,Ucayali,Rural,Primaria,Informal,32,1817.09,No
+400,40,Masculino,Ucayali,Urbana,Primaria,Formal,43,2282.46,No
+401,24,Femenino,Ayacucho,Urbana,Secundaria,Informal,3,1190.73,No
+402,55,Masculino,La Libertad,Urbana,Sin estudios,Formal,38,1785.73,No
+403,18,Masculino,Arequipa,Urbana,Técnico,Informal,39,532.43,No
+404,46,Masculino,Ayacucho,Rural,Secundaria,Desempleado,1,869.0,No
+405,58,Masculino,La Libertad,Rural,Secundaria,Formal,6,859.86,No
+406,19,Masculino,La Libertad,Rural,Sin estudios,Informal,14,782.45,Sí
+407,36,Femenino,Cusco,Urbana,Técnico,Formal,48,1104.67,No
+408,26,Masculino,Lima,Urbana,Técnico,Desempleado,41,1734.46,No
+409,25,Masculino,Lima,Rural,Secundaria,Informal,1,700.09,No
+410,35,Masculino,Cusco,Urbana,Técnico,Formal,43,571.63,No
+411,33,Masculino,Ucayali,Rural,Primaria,Informal,21,640.47,No
+412,28,Femenino,Ayacucho,Rural,Primaria,Informal,49,2371.06,No
+413,21,Femenino,La Libertad,Urbana,Técnico,Desempleado,25,1140.72,No
+414,19,Masculino,La Libertad,Rural,Secundaria,Formal,27,1130.7,No
+415,62,Femenino,Ucayali,Urbana,Universitario,Informal,46,1232.61,No
+416,19,Masculino,Cusco,Urbana,Primaria,Informal,16,1287.51,No
+417,48,Masculino,Lima,Urbana,Técnico,Formal,43,1807.59,No
+418,61,Masculino,Ucayali,Urbana,Secundaria,Formal,3,551.04,No
+419,47,Femenino,La Libertad,Urbana,Universitario,Desempleado,38,887.21,No
+420,30,Femenino,Ayacucho,Urbana,Universitario,Desempleado,21,2182.42,No
+421,37,Femenino,La Libertad,Urbana,Técnico,Informal,25,1342.7,Sí
+422,28,Femenino,La Libertad,Urbana,Secundaria,Informal,1,678.13,No
+423,43,Masculino,Lima,Rural,Secundaria,Informal,6,1620.14,No
+424,62,Masculino,Arequipa,Urbana,Secundaria,Formal,11,2813.86,No
+425,62,Femenino,Arequipa,Urbana,Universitario,Informal,26,1056.57,No
+426,43,Masculino,Lima,Urbana,Primaria,Formal,8,1117.66,Sí
+427,58,Masculino,Ucayali,Rural,Técnico,Formal,32,1074.69,No
+428,50,Masculino,Ayacucho,Rural,Técnico,Formal,28,763.6,No
+429,26,Femenino,La Libertad,Urbana,Secundaria,Desempleado,12,1549.12,No
+430,52,Femenino,Lima,Urbana,Primaria,Informal,20,1335.88,No
+431,49,Femenino,Ucayali,Rural,Técnico,Informal,34,1729.86,No
+432,26,Femenino,Lima,Rural,Universitario,Informal,40,2640.63,No
+433,42,Femenino,La Libertad,Urbana,Secundaria,Informal,36,2195.4,No
+434,46,Masculino,Arequipa,Urbana,Técnico,Informal,49,1801.82,No
+435,33,Masculino,Ayacucho,Urbana,Secundaria,Formal,33,114.92,Sí
+436,58,Masculino,Ayacucho,Urbana,Secundaria,Formal,25,1863.48,No
+437,45,Femenino,La Libertad,Urbana,Primaria,Informal,0,1746.28,No
+438,34,Femenino,Arequipa,Urbana,Secundaria,Desempleado,24,2339.68,No
+439,54,Masculino,Ucayali,Rural,Secundaria,Formal,31,2003.42,No
+440,42,Femenino,Arequipa,Rural,Universitario,Formal,27,2096.38,No
+441,31,Masculino,La Libertad,Urbana,Primaria,Formal,34,1476.06,Sí
+442,54,Masculino,Ayacucho,Urbana,Universitario,Informal,7,1622.6,Sí
+443,34,Masculino,Ucayali,Urbana,Universitario,Informal,25,1472.06,Sí
+444,18,Masculino,Arequipa,Urbana,Primaria,Formal,23,1233.21,No
+445,52,Masculino,Cusco,Urbana,Sin estudios,Formal,4,2098.72,Sí
+446,48,Masculino,Lima,Rural,Universitario,Informal,1,2085.16,No
+447,29,Masculino,Lima,Rural,Secundaria,Desempleado,30,1055.62,Sí
+448,39,Femenino,La Libertad,Urbana,Secundaria,Formal,5,1394.43,No
+449,50,Masculino,Arequipa,Urbana,Primaria,Informal,38,570.5,No
+450,25,Masculino,La Libertad,Urbana,Secundaria,Formal,17,656.69,No
+451,40,Masculino,Cusco,Rural,Secundaria,Informal,37,2564.1,No
+452,58,Masculino,Ayacucho,Urbana,Universitario,Informal,27,1436.48,No
+453,18,Femenino,Ucayali,Urbana,Secundaria,Desempleado,10,1421.6,No
+454,30,Masculino,Ayacucho,Urbana,Técnico,Formal,11,1174.87,No
+455,51,Masculino,Arequipa,Urbana,Secundaria,Desempleado,38,1708.06,No
+456,33,Masculino,Ayacucho,Urbana,Técnico,Formal,45,1357.17,Sí
+457,33,Masculino,Ayacucho,Urbana,Universitario,Informal,18,1583.55,Sí
+458,51,Femenino,Arequipa,Urbana,Técnico,Formal,19,1687.14,No
+459,51,Femenino,Arequipa,Rural,Primaria,Informal,33,1021.58,No
+460,25,Masculino,Ucayali,Urbana,Sin estudios,Informal,34,1931.74,Sí
+461,21,Masculino,Arequipa,Urbana,Universitario,Informal,16,1519.69,No
+462,20,Masculino,Ucayali,Urbana,Universitario,Formal,35,1857.95,No
+463,46,Femenino,Ucayali,Rural,Universitario,Desempleado,24,1636.95,No
+464,46,Femenino,Ucayali,Rural,Universitario,Informal,42,1379.5,No
+465,39,Masculino,La Libertad,Urbana,Universitario,Formal,13,1858.4,Sí
+466,41,Femenino,La Libertad,Urbana,Secundaria,Desempleado,16,1301.39,No
+467,62,Femenino,Ucayali,Urbana,Técnico,Formal,9,2159.46,No
+468,57,Masculino,Arequipa,Rural,Técnico,Formal,37,182.58,No
+469,34,Masculino,Ucayali,Urbana,Universitario,Informal,26,2058.12,No
+470,50,Masculino,Cusco,Urbana,Primaria,Desempleado,30,2449.8,No
+471,21,Femenino,Lima,Urbana,Secundaria,Formal,45,2144.52,No
+472,21,Masculino,Arequipa,Rural,Universitario,Informal,20,2467.47,Sí
+473,35,Masculino,Ayacucho,Urbana,Secundaria,Desempleado,8,2180.87,No
+474,44,Masculino,Lima,Urbana,Primaria,Informal,43,1197.04,No
+475,30,Masculino,Ucayali,Urbana,Primaria,Informal,26,1142.39,Sí
+476,24,Masculino,Ucayali,Urbana,Técnico,Informal,11,1154.32,No
+477,44,Femenino,La Libertad,Urbana,Primaria,Formal,4,2015.38,No
+478,61,Femenino,Cusco,Urbana,Secundaria,Informal,19,1085.26,No
+479,35,Femenino,Lima,Urbana,Primaria,Informal,31,901.94,No
+480,50,Masculino,Ayacucho,Urbana,Universitario,Informal,7,2175.99,Sí
+481,42,Masculino,Ucayali,Urbana,Técnico,Informal,45,594.69,Sí
+482,28,Femenino,Arequipa,Urbana,Primaria,Desempleado,2,2579.09,No
+483,22,Masculino,Lima,Urbana,Técnico,Informal,36,1323.43,No
+484,38,Femenino,Cusco,Urbana,Secundaria,Formal,23,800.19,No
+485,48,Femenino,Ayacucho,Urbana,Técnico,Formal,7,792.06,No
+486,35,Femenino,Cusco,Urbana,Universitario,Informal,3,1651.48,No
+487,41,Femenino,Ayacucho,Rural,Secundaria,Informal,46,171.63,Sí
+488,56,Masculino,Ayacucho,Rural,Técnico,Formal,27,1568.98,Sí
+489,20,Masculino,Arequipa,Urbana,Universitario,Desempleado,28,1381.84,No
+490,61,Femenino,La Libertad,Rural,Universitario,Informal,31,1362.94,No
+491,35,Masculino,Arequipa,Urbana,Secundaria,Informal,18,915.77,Sí
+492,39,Femenino,La Libertad,Rural,Universitario,Formal,40,1491.51,No
+493,47,Femenino,La Libertad,Urbana,Universitario,Informal,35,1035.7,Sí
+494,18,Masculino,Ucayali,Urbana,Sin estudios,Informal,40,705.88,Sí
+495,38,Femenino,Lima,Urbana,Primaria,Desempleado,2,2299.42,Sí
+496,28,Masculino,Ucayali,Urbana,Técnico,Informal,42,1307.84,Sí
+497,60,Masculino,Arequipa,Rural,Universitario,Formal,29,782.66,No
+498,31,Femenino,La Libertad,Urbana,Técnico,Desempleado,6,1412.86,No
+499,62,Masculino,La Libertad,Urbana,Primaria,Informal,12,1683.68,No
+500,38,Femenino,Ucayali,Rural,Primaria,Desempleado,33,2027.34,No
+501,36,Femenino,Ucayali,Urbana,Universitario,Informal,9,1759.74,No
+502,56,Femenino,Ayacucho,Urbana,Sin estudios,Desempleado,6,1784.05,Sí
+503,38,Masculino,Arequipa,Urbana,Técnico,Desempleado,42,279.85,No
+504,21,Femenino,Ayacucho,Rural,Primaria,Formal,32,885.91,No
+505,58,Masculino,Cusco,Urbana,Secundaria,Informal,8,1001.98,No
+506,42,Femenino,Ucayali,Urbana,Secundaria,Formal,25,1824.960639418965,No
+507,18,Masculino,Arequipa,Urbana,Técnico,Informal,38,1726.65,No
+508,40,Femenino,Ucayali,Urbana,Universitario,Formal,18,1094.83,Sí
+509,38,Femenino,Arequipa,Urbana,Universitario,Informal,31,1007.34,Sí
+510,36,Femenino,Arequipa,Rural,Primaria,Informal,11,1260.39,No
+511,51,Masculino,Arequipa,Urbana,Secundaria,Informal,39,1538.15,No
+512,48,Masculino,Ayacucho,Urbana,Técnico,Desempleado,45,1186.79,No
+513,29,Masculino,Cusco,Urbana,Técnico,Formal,45,2009.3,No
+514,45,Masculino,Arequipa,Urbana,Primaria,Informal,4,1210.36,No
+515,45,Femenino,Ucayali,Urbana,Técnico,Informal,44,1562.54,No
+516,54,Masculino,Lima,Urbana,Universitario,Formal,25,1378.95,No
+517,63,Masculino,Cusco,Urbana,Técnico,Formal,12,1663.05,No
+518,24,Masculino,Ucayali,Urbana,Primaria,Desempleado,13,1748.26,Sí
+519,33,Masculino,Arequipa,Rural,Primaria,Informal,22,808.01,No
+520,48,Masculino,Lima,Urbana,Secundaria,Formal,4,1140.11,Sí
+521,41,Masculino,La Libertad,Rural,Sin estudios,Informal,17,335.1,Sí
+522,47,Masculino,La Libertad,Rural,Universitario,Desempleado,26,234.31,Sí
+523,54,Masculino,Arequipa,Rural,Técnico,Formal,21,1379.09,No
+524,44,Femenino,Cusco,Rural,Universitario,Informal,27,1922.59,No
+525,63,Femenino,Arequipa,Rural,Secundaria,Informal,46,1503.46,Sí
+526,57,Femenino,Cusco,Urbana,Secundaria,Informal,23,1317.99,Sí
+527,39,Femenino,Arequipa,Urbana,Secundaria,Formal,39,1636.39,Sí
+528,42,Masculino,La Libertad,Urbana,Técnico,Desempleado,6,1940.85,No
+529,56,Masculino,Lima,Rural,Universitario,Formal,23,1280.21,No
+530,25,Femenino,Ucayali,Urbana,Técnico,Formal,24,1748.81,Sí
+531,43,Masculino,Arequipa,Rural,Secundaria,Formal,17,1540.11,No
+532,37,Femenino,La Libertad,Urbana,Secundaria,Formal,1,1918.05,No
+533,54,Femenino,Lima,Urbana,Secundaria,Desempleado,36,1421.52,No
+534,47,Masculino,Arequipa,Urbana,Secundaria,Informal,30,1648.03,Sí
+535,34,Masculino,Arequipa,Urbana,Universitario,Formal,1,861.61,Sí
+536,49,Masculino,Ayacucho,Urbana,Universitario,Desempleado,1,840.85,Sí
+537,24,Femenino,Cusco,Urbana,Universitario,Informal,2,1534.28,Sí
+538,44,Masculino,La Libertad,Rural,Técnico,Informal,8,761.15,Sí
+539,51,Masculino,Ucayali,Urbana,Técnico,Formal,45,1761.1,Sí
+540,29,Masculino,Cusco,Rural,Universitario,Desempleado,27,1533.07,No
+541,20,Femenino,Lima,Urbana,Técnico,Informal,45,1430.98,No
+542,22,Masculino,Ucayali,Rural,Secundaria,Informal,32,2762.52,No
+543,45,Femenino,Ayacucho,Urbana,Secundaria,Formal,9,1545.2,No
+544,51,Masculino,Lima,Urbana,Secundaria,Formal,43,1733.96,No
+545,42,Masculino,Cusco,Urbana,Secundaria,Formal,23,810.6185917379441,No
+546,55,Femenino,Lima,Urbana,Secundaria,Informal,42,1216.78,No
+547,39,Masculino,Ayacucho,Rural,Secundaria,Informal,28,1439.81,Sí
+548,28,Femenino,Lima,Urbana,Universitario,Informal,12,2409.296256966086,No
+549,61,Femenino,Cusco,Urbana,Primaria,Formal,42,1284.58,Sí
+550,61,Masculino,Lima,Rural,Técnico,Formal,39,760.08,No
+551,32,Masculino,Arequipa,Urbana,Universitario,Formal,11,1176.62,No
+552,58,Masculino,La Libertad,Rural,Secundaria,Informal,22,1109.89,No
+553,37,Masculino,Arequipa,Urbana,Técnico,Formal,12,1631.73,No
+554,29,Femenino,Ayacucho,Urbana,Secundaria,Desempleado,0,561.83,Sí
+555,35,Femenino,Cusco,Urbana,Técnico,Desempleado,7,479.02,No
+556,44,Masculino,La Libertad,Urbana,Universitario,Desempleado,32,1469.76,No
+557,61,Femenino,Cusco,Urbana,Secundaria,Formal,33,1569.84,Sí
+558,38,Masculino,Arequipa,Urbana,Técnico,Formal,34,814.74,No
+559,20,Masculino,Arequipa,Urbana,Secundaria,Formal,10,2957.25,No
+560,27,Masculino,Arequipa,Urbana,Secundaria,Formal,32,1861.89,No
+561,52,Masculino,Lima,Urbana,Técnico,Formal,29,365.2,No
+562,42,Femenino,Arequipa,Urbana,Técnico,Formal,20,2294.74,Sí
+563,52,Femenino,Cusco,Rural,Secundaria,Informal,20,962.67,No
+564,30,Masculino,Ayacucho,Urbana,Técnico,Informal,2,1578.45,No
+565,26,Masculino,Lima,Rural,Técnico,Informal,8,1041.5,Sí
+566,59,Masculino,Ayacucho,Urbana,Sin estudios,Informal,5,1198.54,No
+567,52,Masculino,La Libertad,Rural,Técnico,Desempleado,24,1704.12,No
+568,28,Masculino,Lima,Urbana,Secundaria,Formal,47,1934.72,Sí
+569,27,Masculino,Ayacucho,Urbana,Universitario,Informal,20,1984.45,No
+570,23,Femenino,La Libertad,Urbana,Primaria,Informal,29,179.82,Sí
+571,46,Femenino,Cusco,Urbana,Técnico,Desempleado,38,656.37,No
+572,57,Femenino,Arequipa,Rural,Técnico,Informal,3,2039.55,Sí
+573,54,Masculino,Cusco,Rural,Técnico,Informal,40,1168.09,No
+574,36,Femenino,Arequipa,Urbana,Universitario,Formal,27,1851.68,No
+575,41,Femenino,Arequipa,Rural,Técnico,Formal,43,1410.88,Sí
+576,63,Masculino,Arequipa,Urbana,Sin estudios,Informal,36,443.97,No
+577,64,Femenino,La Libertad,Rural,Secundaria,Informal,23,1807.56,No
+578,35,Masculino,Ayacucho,Rural,Primaria,Desempleado,42,1348.21,Sí
+579,57,Masculino,Cusco,Rural,Sin estudios,Desempleado,18,887.85,No
+580,23,Masculino,La Libertad,Rural,Secundaria,Informal,10,690.78,No
+581,21,Femenino,Arequipa,Urbana,Técnico,Informal,11,1968.81,No
+582,19,Femenino,Arequipa,Urbana,Técnico,Informal,6,2190.65,No
+583,22,Masculino,Lima,Urbana,Secundaria,Desempleado,29,463.8,No
+584,26,Masculino,La Libertad,Rural,Secundaria,Formal,15,1021.31,No
+585,40,Masculino,Ayacucho,Rural,Primaria,Desempleado,32,927.56,Sí
+586,59,Masculino,Lima,Rural,Secundaria,Informal,14,1309.74,No
+587,60,Femenino,Ucayali,Urbana,Secundaria,Formal,2,1645.32,Sí
+588,32,Femenino,Ayacucho,Urbana,Técnico,Informal,23,706.34,No
+589,41,Masculino,Arequipa,Urbana,Técnico,Informal,27,525.32,Sí
+590,41,Masculino,Ucayali,Rural,Universitario,Formal,35,1704.54,Sí
+591,28,Masculino,Ucayali,Urbana,Técnico,Formal,4,1690.1,No
+592,39,Femenino,La Libertad,Urbana,Secundaria,Informal,3,900.62,No
+593,33,Femenino,Lima,Rural,Secundaria,Informal,43,626.96,Sí
+594,55,Masculino,La Libertad,Rural,Secundaria,Informal,29,1164.59,No
+595,21,Masculino,Cusco,Urbana,Técnico,Formal,11,688.51,Sí
+596,54,Femenino,Arequipa,Rural,Técnico,Desempleado,46,1612.53,No
+597,38,Masculino,Arequipa,Urbana,Universitario,Informal,4,1945.69,Sí
+598,32,Masculino,Ucayali,Urbana,Primaria,Formal,46,2218.17,No
+599,63,Masculino,Ucayali,Rural,Primaria,Informal,14,1839.06,No
+600,42,Masculino,Ayacucho,Urbana,Universitario,Formal,8,1730.15,No
+601,21,Masculino,Cusco,Urbana,Secundaria,Formal,8,1532.27,No
+602,24,Femenino,Lima,Urbana,Primaria,Formal,36,410.18279350293466,No
+603,55,Femenino,Lima,Rural,Secundaria,Formal,14,963.58,No
+604,40,Femenino,Arequipa,Urbana,Primaria,Formal,27,947.19,No
+605,48,Masculino,Ucayali,Urbana,Técnico,Formal,10,1911.15,Sí
+606,26,Masculino,Arequipa,Urbana,Secundaria,Informal,48,834.8,Sí
+607,25,Femenino,Lima,Rural,Técnico,Formal,4,363.95,No
+608,50,Masculino,Cusco,Urbana,Secundaria,Desempleado,19,2106.74,No
+609,57,Masculino,La Libertad,Rural,Universitario,Informal,27,959.02,Sí
+610,59,Femenino,La Libertad,Urbana,Primaria,Desempleado,18,1594.04,Sí
+611,58,Femenino,Cusco,Urbana,Secundaria,Desempleado,2,1679.35,No
+612,38,Femenino,Lima,Urbana,Universitario,Formal,39,1517.04,No
+613,35,Masculino,Lima,Urbana,Primaria,Desempleado,23,2396.75,Sí
+614,47,Femenino,Ayacucho,Urbana,Universitario,Desempleado,22,1155.81,No
+615,42,Femenino,Ucayali,Urbana,Primaria,Formal,46,1385.51,No
+616,48,Femenino,La Libertad,Urbana,Técnico,Informal,39,1136.13,Sí
+617,21,Masculino,Lima,Rural,Universitario,Informal,28,1637.52,No
+618,19,Masculino,Cusco,Rural,Universitario,Formal,11,2122.77,No
+619,24,Masculino,Lima,Rural,Técnico,Informal,49,1240.63,No
+620,49,Femenino,Cusco,Urbana,Secundaria,Formal,35,2021.83,No
+621,43,Masculino,La Libertad,Rural,Secundaria,Informal,8,1324.1,No
+622,20,Femenino,Cusco,Urbana,Universitario,Formal,29,1281.01,Sí
+623,31,Femenino,Ayacucho,Urbana,Primaria,Informal,43,1463.97,No
+624,52,Femenino,Ucayali,Rural,Técnico,Informal,47,1988.6049265425927,No
+625,33,Masculino,Arequipa,Rural,Universitario,Informal,41,368.33,No
+626,31,Femenino,Ayacucho,Urbana,Técnico,Formal,14,2231.28,Sí
+627,63,Femenino,La Libertad,Rural,Secundaria,Formal,14,1287.28,Sí
+628,50,Femenino,Arequipa,Urbana,Técnico,Formal,30,364.61,Sí
+629,31,Femenino,Lima,Rural,Técnico,Formal,36,792.43,No
+630,57,Femenino,Arequipa,Rural,Primaria,Formal,43,1420.72,No
+631,58,Masculino,Cusco,Urbana,Primaria,Informal,15,1410.2,Sí
+632,36,Femenino,Arequipa,Urbana,Secundaria,Formal,47,903.05,No
+633,30,Masculino,Cusco,Urbana,Secundaria,Formal,49,2049.98,No
+634,58,Femenino,Ucayali,Urbana,Técnico,Formal,37,1034.83,No
+635,58,Masculino,Lima,Urbana,Secundaria,Informal,36,1319.88,Sí
+636,62,Femenino,Cusco,Urbana,Primaria,Formal,14,1718.6,Sí
+637,42,Femenino,Lima,Urbana,Sin estudios,Desempleado,32,1825.4,Sí
+638,25,Masculino,Cusco,Urbana,Universitario,Formal,16,2059.51,No
+639,18,Masculino,La Libertad,Urbana,Secundaria,Desempleado,46,1135.04,No
+640,43,Masculino,Cusco,Rural,Técnico,Formal,41,1203.82,No
+641,40,Masculino,Ucayali,Rural,Universitario,Informal,27,1891.71,No
+642,54,Masculino,Ayacucho,Rural,Secundaria,Formal,3,1834.19,No
+643,50,Femenino,La Libertad,Urbana,Secundaria,Formal,47,759.55,No
+644,58,Femenino,Ayacucho,Urbana,Primaria,Desempleado,21,1813.3,No
+645,27,Femenino,Arequipa,Urbana,Primaria,Informal,44,1586.7,No
+646,29,Femenino,Ucayali,Urbana,Secundaria,Formal,16,1036.16,Sí
+647,28,Masculino,Arequipa,Urbana,Secundaria,Formal,25,1310.63,No
+648,35,Femenino,La Libertad,Urbana,Técnico,Informal,16,1800.11,No
+649,55,Masculino,Arequipa,Rural,Secundaria,Informal,5,752.65,No
+650,56,Femenino,La Libertad,Rural,Secundaria,Informal,20,1276.61,No
+651,42,Femenino,Lima,Urbana,Secundaria,Informal,34,1662.63,No
+652,62,Masculino,Ucayali,Urbana,Universitario,Formal,13,817.06,No
+653,58,Femenino,Cusco,Urbana,Primaria,Formal,9,2769.8796233635685,No
+654,24,Masculino,Ayacucho,Urbana,Sin estudios,Formal,23,1272.69,No
+655,28,Femenino,La Libertad,Urbana,Primaria,Formal,46,502.05,No
+656,61,Femenino,Ayacucho,Rural,Secundaria,Formal,0,1859.64,No
+657,52,Femenino,Ayacucho,Rural,Técnico,Informal,39,143.05,No
+658,58,Masculino,Cusco,Urbana,Universitario,Formal,41,2260.09,Sí
+659,63,Masculino,Ucayali,Urbana,Técnico,Formal,43,412.18,Sí
+660,53,Femenino,La Libertad,Rural,Universitario,Informal,25,2274.48,No
+661,29,Femenino,Cusco,Urbana,Técnico,Informal,36,2096.84,No
+662,56,Masculino,Ayacucho,Rural,Sin estudios,Desempleado,40,1612.15,No
+663,24,Masculino,Cusco,Urbana,Técnico,Informal,0,2179.59,No
+664,50,Femenino,Lima,Rural,Secundaria,Informal,15,2146.6921396020507,No
+665,61,Masculino,Lima,Urbana,Universitario,Informal,4,2130.23,No
+666,42,Masculino,Ucayali,Urbana,Secundaria,Desempleado,4,1008.25,No
+667,45,Femenino,Ayacucho,Urbana,Técnico,Desempleado,2,1371.49,No
+668,32,Masculino,Cusco,Urbana,Técnico,Desempleado,43,1721.65,Sí
+669,43,Masculino,Ayacucho,Rural,Primaria,Desempleado,40,2036.79,No
+670,58,Femenino,Arequipa,Urbana,Primaria,Desempleado,39,1505.51,Sí
+671,47,Femenino,La Libertad,Urbana,Secundaria,Desempleado,10,782.89,Sí
+672,36,Femenino,Ayacucho,Rural,Técnico,Informal,3,966.36,No
+673,41,Masculino,Lima,Urbana,Técnico,Formal,39,1505.23,No
+674,36,Masculino,Cusco,Urbana,Técnico,Informal,1,566.39,Sí
+675,20,Femenino,Arequipa,Urbana,Primaria,Desempleado,29,766.85,No
+676,29,Femenino,La Libertad,Urbana,Técnico,Desempleado,37,2189.98,No
+677,28,Masculino,Ucayali,Rural,Secundaria,Informal,28,1616.35,Sí
+678,44,Masculino,Cusco,Urbana,Secundaria,Desempleado,26,1465.76,No
+679,32,Femenino,La Libertad,Rural,Primaria,Formal,32,999.61,No
+680,25,Femenino,Arequipa,Rural,Técnico,Formal,3,1534.07,No
+681,60,Femenino,Cusco,Urbana,Secundaria,Formal,48,650.95,No
+682,19,Femenino,Ayacucho,Urbana,Primaria,Formal,32,1693.44,No
+683,23,Masculino,Cusco,Urbana,Secundaria,Informal,3,726.23,Sí
+684,18,Femenino,Ayacucho,Rural,Secundaria,Informal,21,2505.48,No
+685,21,Masculino,Ucayali,Urbana,Secundaria,Informal,11,426.25,No
+686,36,Masculino,Ayacucho,Urbana,Universitario,Informal,11,744.7,Sí
+687,46,Masculino,Lima,Urbana,Sin estudios,Desempleado,34,1978.13,No
+688,25,Femenino,Ucayali,Rural,Primaria,Informal,9,1543.78,Sí
+689,47,Masculino,Ayacucho,Rural,Técnico,Desempleado,45,1914.08,No
+690,40,Femenino,Cusco,Urbana,Universitario,Informal,8,2706.28,No
+691,52,Femenino,Ayacucho,Urbana,Técnico,Informal,45,2002.13,No
+692,18,Femenino,Arequipa,Urbana,Primaria,Formal,31,46.03,No
+693,50,Masculino,Lima,Urbana,Secundaria,Formal,39,814.4,No
+694,46,Masculino,Ayacucho,Urbana,Primaria,Formal,41,1519.96,Sí
+695,61,Femenino,Ayacucho,Urbana,Técnico,Formal,8,1006.33,No
+696,30,Femenino,Arequipa,Urbana,Técnico,Formal,49,1241.77,No
+697,24,Masculino,Cusco,Urbana,Primaria,Formal,21,2019.01,Sí
+698,50,Masculino,Ayacucho,Urbana,Secundaria,Desempleado,43,988.75,No
+699,27,Femenino,Ucayali,Urbana,Secundaria,Informal,43,913.51,No
+700,43,Masculino,Arequipa,Urbana,Secundaria,Informal,47,899.98,Sí
+701,33,Femenino,Cusco,Urbana,Universitario,Informal,20,1425.29,No
+702,56,Masculino,Ayacucho,Urbana,Secundaria,Informal,33,394.16,Sí
+703,64,Femenino,Cusco,Urbana,Primaria,Desempleado,29,1116.91,No
+704,30,Masculino,Cusco,Urbana,Secundaria,Formal,8,1352.25,No
+705,39,Masculino,Lima,Rural,Técnico,Formal,11,797.98,No
+706,46,Femenino,Ayacucho,Urbana,Sin estudios,Desempleado,24,1440.8,No
+707,43,Masculino,Ayacucho,Urbana,Primaria,Formal,48,1293.99,No
+708,21,Masculino,Ucayali,Urbana,Secundaria,Informal,23,1307.53,Sí
+709,58,Femenino,Ucayali,Urbana,Secundaria,Desempleado,17,1712.84,No
+710,36,Masculino,Arequipa,Urbana,Secundaria,Formal,38,826.93,Sí
+711,58,Femenino,Ayacucho,Rural,Secundaria,Informal,5,1987.09,No
+712,44,Femenino,Lima,Urbana,Primaria,Formal,44,1507.28,Sí
+713,50,Femenino,Arequipa,Rural,Secundaria,Informal,3,1940.03,No
+714,50,Femenino,La Libertad,Rural,Secundaria,Informal,36,1790.21,Sí
+715,52,Masculino,Cusco,Urbana,Técnico,Informal,6,1519.84,No
+716,60,Masculino,Cusco,Urbana,Universitario,Informal,43,1901.56,Sí
+717,45,Femenino,Ucayali,Urbana,Técnico,Informal,28,1037.34,No
+718,30,Masculino,Ucayali,Urbana,Secundaria,Informal,49,1356.29,No
+719,42,Masculino,Lima,Rural,Primaria,Desempleado,37,2003.63,Sí
+720,61,Masculino,Ayacucho,Rural,Universitario,Desempleado,0,1139.34,Sí
+721,22,Femenino,Cusco,Urbana,Secundaria,Desempleado,16,1733.69,No
+722,27,Masculino,Arequipa,Urbana,Universitario,Desempleado,20,1197.51,Sí
+723,62,Femenino,Arequipa,Urbana,Primaria,Informal,12,1979.91,No
+724,25,Masculino,Cusco,Rural,Técnico,Formal,7,2084.39,No
+725,27,Masculino,Ucayali,Urbana,Primaria,Informal,4,1118.29,No
+726,28,Femenino,Lima,Urbana,Primaria,Formal,27,883.48,No
+727,63,Masculino,Cusco,Rural,Primaria,Formal,9,1148.64,No
+728,46,Masculino,Ayacucho,Rural,Técnico,Formal,37,273.03,No
+729,28,Masculino,Arequipa,Urbana,Secundaria,Formal,11,1232.33,No
+730,61,Femenino,Ucayali,Urbana,Primaria,Informal,36,2027.77,No
+731,51,Masculino,Ucayali,Urbana,Universitario,Formal,48,61.73,Sí
+732,46,Femenino,Cusco,Urbana,Técnico,Desempleado,28,2642.292814417372,Sí
+733,37,Masculino,Arequipa,Rural,Técnico,Desempleado,27,791.83,No
+734,57,Masculino,Ayacucho,Urbana,Secundaria,Desempleado,30,1361.35,Sí
+735,21,Masculino,Ucayali,Urbana,Secundaria,Informal,1,1290.97,Sí
+736,29,Femenino,La Libertad,Rural,Secundaria,Informal,38,1957.0,No
+737,31,Femenino,La Libertad,Urbana,Técnico,Formal,47,958.46,No
+738,45,Masculino,Cusco,Urbana,Universitario,Formal,8,1079.65,Sí
+739,22,Masculino,Cusco,Rural,Técnico,Informal,11,1300.2458859735518,No
+740,20,Masculino,Ucayali,Urbana,Primaria,Desempleado,2,1431.34,Sí
+741,63,Masculino,Ayacucho,Urbana,Técnico,Desempleado,32,354.04,No
+742,61,Femenino,Ucayali,Rural,Universitario,Informal,44,195.96,No
+743,34,Femenino,La Libertad,Urbana,Universitario,Informal,21,1665.95,Sí
+744,46,Masculino,Arequipa,Urbana,Secundaria,Formal,20,897.34,No
+745,36,Femenino,La Libertad,Urbana,Técnico,Desempleado,2,1035.66,No
+746,51,Masculino,Arequipa,Urbana,Secundaria,Formal,9,356.91,No
+747,42,Femenino,Lima,Urbana,Secundaria,Desempleado,0,1578.32,No
+748,18,Femenino,La Libertad,Urbana,Primaria,Formal,13,1368.93,No
+749,40,Femenino,Arequipa,Urbana,Técnico,Formal,11,1027.13,No
+750,37,Masculino,Arequipa,Urbana,Primaria,Formal,37,564.39,No
+751,57,Masculino,Cusco,Urbana,Primaria,Informal,9,1037.56,No
+752,40,Masculino,Lima,Urbana,Primaria,Informal,15,2032.1,No
+753,22,Masculino,Arequipa,Urbana,Secundaria,Informal,17,446.95,No
+754,57,Femenino,Arequipa,Rural,Universitario,Formal,6,1561.29,Sí
+755,22,Femenino,Ayacucho,Urbana,Secundaria,Informal,33,1920.51,No
+756,41,Femenino,Ayacucho,Urbana,Técnico,Formal,7,1069.66,Sí
+757,50,Femenino,Arequipa,Urbana,Técnico,Formal,36,1297.08,No
+758,40,Masculino,Ucayali,Urbana,Universitario,Informal,31,1846.59,No
+759,28,Femenino,Ayacucho,Rural,Técnico,Informal,49,3082.15,Sí
+760,24,Femenino,Cusco,Urbana,Secundaria,Informal,44,2080.45,No
+761,62,Masculino,La Libertad,Urbana,Secundaria,Informal,37,1116.01,Sí
+762,45,Femenino,Arequipa,Rural,Primaria,Informal,23,1436.92,No
+763,49,Masculino,Arequipa,Rural,Secundaria,Formal,17,1960.99,No
+764,22,Femenino,Ucayali,Urbana,Primaria,Informal,46,1406.12,No
+765,26,Masculino,Lima,Urbana,Secundaria,Informal,7,453.98,No
+766,23,Femenino,Arequipa,Urbana,Universitario,Formal,30,571.99,Sí
+767,22,Masculino,Cusco,Urbana,Secundaria,Informal,3,1229.48,No
+768,40,Masculino,La Libertad,Rural,Secundaria,Desempleado,43,2272.1,No
+769,18,Femenino,Ayacucho,Rural,Universitario,Informal,18,2032.46,No
+770,23,Femenino,La Libertad,Rural,Técnico,Informal,39,2279.73,Sí
+771,50,Femenino,Ucayali,Urbana,Primaria,Informal,26,1222.18,No
+772,38,Femenino,Cusco,Rural,Primaria,Informal,47,856.58,No
+773,33,Femenino,Cusco,Urbana,Universitario,Desempleado,12,705.86,No
+774,50,Femenino,La Libertad,Urbana,Universitario,Formal,23,831.41,No
+775,26,Masculino,Ucayali,Rural,Secundaria,Desempleado,14,912.47,Sí
+776,18,Masculino,Cusco,Urbana,Primaria,Desempleado,45,2171.07,Sí
+777,18,Masculino,Cusco,Urbana,Primaria,Informal,19,958.92,No
+778,50,Masculino,Ayacucho,Urbana,Universitario,Formal,32,641.3,No
+779,48,Femenino,Lima,Urbana,Secundaria,Formal,22,1629.07,No
+780,34,Masculino,Arequipa,Urbana,Secundaria,Formal,40,1093.23,No
+781,19,Masculino,La Libertad,Urbana,Sin estudios,Formal,46,843.8,No
+782,29,Femenino,Lima,Urbana,Primaria,Informal,26,1476.47,Sí
+783,25,Femenino,Cusco,Rural,Técnico,Informal,32,585.54,Sí
+784,43,Femenino,Cusco,Urbana,Secundaria,Formal,20,1205.7363712738904,No
+785,63,Masculino,La Libertad,Urbana,Técnico,Informal,46,826.13,No
+786,29,Femenino,Ayacucho,Rural,Primaria,Formal,28,1420.78,No
+787,35,Femenino,La Libertad,Urbana,Universitario,Formal,24,1331.76,No
+788,32,Femenino,Ucayali,Rural,Secundaria,Formal,29,460.8,No
+789,29,Femenino,La Libertad,Urbana,Secundaria,Formal,49,1488.4,No
+790,41,Masculino,Ucayali,Rural,Universitario,Formal,21,2692.339053453165,No
+791,53,Masculino,Cusco,Urbana,Universitario,Informal,14,1432.59,No
+792,48,Masculino,Arequipa,Urbana,Técnico,Informal,48,1468.56,No
+793,52,Femenino,La Libertad,Urbana,Universitario,Informal,7,783.51,No
+794,42,Masculino,La Libertad,Rural,Universitario,Informal,43,1979.28,No
+795,22,Masculino,Ayacucho,Rural,Primaria,Informal,41,1699.08,No
+796,61,Masculino,Ayacucho,Urbana,Secundaria,Informal,36,1951.92,No
+797,47,Femenino,Ucayali,Urbana,Secundaria,Informal,21,287.94,No
+798,33,Femenino,La Libertad,Rural,Secundaria,Desempleado,35,788.44,Sí
+799,24,Masculino,Ucayali,Urbana,Universitario,Formal,37,2419.01,No
+800,35,Masculino,Ayacucho,Rural,Secundaria,Informal,27,1372.74,No
+801,56,Femenino,Ucayali,Urbana,Técnico,Informal,35,56.18,No
+802,44,Masculino,Cusco,Rural,Técnico,Informal,1,2077.16,No
+803,61,Femenino,Ayacucho,Rural,Secundaria,Informal,20,1227.41,No
+804,48,Femenino,Ucayali,Urbana,Secundaria,Formal,2,1795.77,No
+805,60,Masculino,Lima,Urbana,Sin estudios,Informal,45,1755.69,No
+806,30,Masculino,Ucayali,Urbana,Técnico,Informal,38,1345.04,No
+807,55,Femenino,Ayacucho,Urbana,Técnico,Formal,1,1137.92,No
+808,31,Femenino,La Libertad,Urbana,Secundaria,Formal,13,1657.55,No
+809,33,Masculino,La Libertad,Urbana,Secundaria,Desempleado,30,1377.69,No
+810,32,Femenino,Cusco,Urbana,Primaria,Informal,4,1199.18,No
+811,22,Masculino,La Libertad,Rural,Secundaria,Desempleado,23,1443.84,Sí
+812,63,Masculino,Cusco,Urbana,Técnico,Formal,3,921.89,No
+813,61,Masculino,Cusco,Urbana,Técnico,Formal,39,633.73,No
+814,23,Masculino,Ucayali,Urbana,Técnico,Formal,27,2067.91,Sí
+815,42,Femenino,Cusco,Urbana,Primaria,Desempleado,31,1500.0,No
+816,39,Masculino,Ucayali,Urbana,Universitario,Formal,48,1784.04,Sí
+817,47,Femenino,Cusco,Urbana,Técnico,Formal,27,1226.79,Sí
+818,21,Femenino,Ucayali,Urbana,Técnico,Formal,25,2815.54,Sí
+819,49,Femenino,La Libertad,Urbana,Universitario,Formal,10,934.86,Sí
+820,31,Masculino,Ayacucho,Rural,Primaria,Informal,45,1407.44,No
+821,61,Femenino,Ucayali,Urbana,Universitario,Informal,12,2229.53,Sí
+822,52,Masculino,Lima,Urbana,Universitario,Formal,17,1869.41,Sí
+823,59,Masculino,Ayacucho,Urbana,Secundaria,Informal,14,867.44,No
+824,50,Femenino,Arequipa,Rural,Secundaria,Formal,7,1399.4,No
+825,44,Masculino,Arequipa,Rural,Técnico,Formal,44,922.81,No
+826,30,Masculino,Ucayali,Urbana,Secundaria,Informal,0,1109.34,No
+827,22,Masculino,Arequipa,Urbana,Técnico,Informal,10,2036.28,No
+828,53,Femenino,La Libertad,Urbana,Secundaria,Informal,13,1052.99,Sí
+829,59,Femenino,La Libertad,Urbana,Técnico,Informal,34,1789.97,No
+830,27,Masculino,La Libertad,Urbana,Técnico,Formal,11,929.08,No
+831,57,Masculino,Arequipa,Urbana,Universitario,Informal,27,1854.51,No
+832,27,Femenino,Arequipa,Urbana,Técnico,Informal,16,998.19,No
+833,64,Femenino,Lima,Urbana,Técnico,Formal,30,985.87,No
+834,27,Masculino,Lima,Rural,Universitario,Formal,16,1668.72,No
+835,39,Masculino,Ayacucho,Urbana,Primaria,Informal,18,765.98,Sí
+836,47,Masculino,Lima,Rural,Universitario,Informal,25,1033.76,No
+837,46,Femenino,Cusco,Rural,Técnico,Formal,30,859.37,Sí
+838,51,Femenino,La Libertad,Urbana,Técnico,Informal,43,888.45,No
+839,62,Masculino,Arequipa,Urbana,Sin estudios,Formal,1,711.74,Sí
+840,56,Masculino,Ucayali,Urbana,Universitario,Formal,16,361.42,Sí
+841,60,Femenino,Ucayali,Urbana,Técnico,Desempleado,30,1216.19,No
+842,34,Femenino,Ayacucho,Urbana,Universitario,Informal,49,586.15,No
+843,41,Masculino,Ayacucho,Urbana,Técnico,Informal,10,785.89,No
+844,35,Masculino,Ucayali,Rural,Secundaria,Formal,4,1391.88,No
+845,56,Femenino,Ayacucho,Urbana,Secundaria,Formal,17,921.64,No
+846,19,Femenino,Cusco,Urbana,Universitario,Formal,5,693.72,Sí
+847,43,Femenino,Ucayali,Rural,Secundaria,Formal,7,1075.59,No
+848,53,Femenino,Ucayali,Urbana,Primaria,Informal,43,1226.54,No
+849,34,Masculino,Arequipa,Urbana,Primaria,Desempleado,40,1369.19,No
+850,22,Femenino,La Libertad,Urbana,Secundaria,Informal,37,658.29,No
+851,44,Femenino,Cusco,Urbana,Técnico,Formal,19,2036.06,No
+852,58,Femenino,Ayacucho,Rural,Primaria,Formal,24,1628.55,Sí
+853,36,Femenino,Arequipa,Urbana,Secundaria,Informal,7,2442.21,No
+854,54,Femenino,Ucayali,Urbana,Primaria,Formal,42,2180.37,No
+855,34,Masculino,Arequipa,Rural,Primaria,Formal,17,904.58,No
+856,40,Femenino,Cusco,Urbana,Sin estudios,Formal,18,1016.3,No
+857,53,Femenino,Arequipa,Rural,Secundaria,Informal,20,2648.44,Sí
+858,23,Masculino,Arequipa,Rural,Universitario,Formal,14,1618.52,No
+859,20,Femenino,Lima,Urbana,Secundaria,Desempleado,39,2003.99,No
+860,54,Masculino,Ucayali,Urbana,Secundaria,Informal,10,1130.65,No
+861,25,Femenino,Ayacucho,Urbana,Secundaria,Informal,27,1210.4,No
+862,61,Femenino,La Libertad,Urbana,Secundaria,Informal,44,2014.07,No
+863,56,Masculino,La Libertad,Urbana,Técnico,Desempleado,42,1115.09,Sí
+864,22,Femenino,Arequipa,Urbana,Secundaria,Desempleado,2,1377.6406959458589,No
+865,62,Masculino,Lima,Urbana,Técnico,Formal,10,2658.06,No
+866,34,Femenino,Cusco,Urbana,Sin estudios,Formal,47,1671.58,No
+867,35,Masculino,Lima,Urbana,Secundaria,Formal,6,2523.35,Sí
+868,38,Femenino,Arequipa,Urbana,Técnico,Formal,26,941.03,Sí
+869,27,Femenino,Ucayali,Urbana,Secundaria,Informal,19,684.96,No
+870,28,Masculino,Lima,Urbana,Universitario,Informal,3,813.81,Sí
+871,46,Masculino,Arequipa,Urbana,Secundaria,Informal,7,1702.37,No
+872,45,Femenino,Ucayali,Urbana,Primaria,Formal,48,2407.18,No
+873,44,Masculino,Lima,Urbana,Técnico,Desempleado,49,1647.06,No
+874,46,Femenino,Arequipa,Rural,Técnico,Informal,2,320.13,Sí
+875,32,Femenino,Lima,Rural,Universitario,Informal,16,1006.49,No
+876,41,Masculino,La Libertad,Rural,Secundaria,Informal,30,2007.92,No
+877,37,Masculino,Arequipa,Rural,Técnico,Desempleado,39,935.71,Sí
+878,60,Masculino,Cusco,Rural,Técnico,Formal,49,1333.73,Sí
+879,30,Femenino,Ayacucho,Urbana,Técnico,Informal,16,1256.28,Sí
+880,36,Femenino,Ucayali,Urbana,Primaria,Formal,48,953.6,No
+881,38,Masculino,Arequipa,Rural,Técnico,Formal,38,1710.53,No
+882,23,Femenino,Ayacucho,Rural,Sin estudios,Informal,8,1589.31,No
+883,60,Masculino,La Libertad,Urbana,Secundaria,Informal,36,1092.06,No
+884,63,Femenino,Ayacucho,Urbana,Secundaria,Informal,41,1098.99,No
+885,63,Masculino,Arequipa,Urbana,Secundaria,Formal,42,1719.39,No
+886,32,Femenino,Cusco,Urbana,Técnico,Formal,5,1551.01,Sí
+887,25,Masculino,Ayacucho,Urbana,Técnico,Desempleado,25,1745.71,No
+888,49,Masculino,Arequipa,Urbana,Secundaria,Desempleado,40,1829.64,No
+889,31,Masculino,Lima,Urbana,Secundaria,Formal,30,1849.27,No
+890,19,Masculino,La Libertad,Urbana,Secundaria,Desempleado,49,279.72,No
+891,32,Femenino,Arequipa,Rural,Secundaria,Formal,22,1532.01,No
+892,51,Femenino,Cusco,Urbana,Secundaria,Informal,36,928.17,Sí
+893,25,Masculino,Arequipa,Urbana,Secundaria,Formal,0,1818.48,No
+894,38,Femenino,Arequipa,Rural,Primaria,Formal,17,433.11,No
+895,64,Masculino,La Libertad,Urbana,Primaria,Informal,42,2000.47,No
+896,28,Masculino,Arequipa,Urbana,Secundaria,Informal,49,985.93,Sí
+897,48,Masculino,Ucayali,Urbana,Secundaria,Formal,37,2300.77,Sí
+898,60,Masculino,Ayacucho,Urbana,Primaria,Formal,0,1382.12,No
+899,40,Masculino,Arequipa,Urbana,Secundaria,Formal,36,2491.8297405129256,No
+900,27,Masculino,Arequipa,Rural,Técnico,Desempleado,43,686.71,Sí
+901,52,Masculino,Ucayali,Urbana,Secundaria,Formal,36,1125.17,No
+902,47,Femenino,Ucayali,Urbana,Universitario,Desempleado,46,1636.17,Sí
+903,51,Masculino,Arequipa,Rural,Técnico,Informal,3,2423.87,No
+904,36,Masculino,Cusco,Urbana,Técnico,Formal,17,599.95,No
+905,40,Masculino,Cusco,Rural,Técnico,Informal,34,1153.78,Sí
+906,45,Femenino,Ucayali,Rural,Secundaria,Informal,12,1176.19,Sí
+907,62,Femenino,Ayacucho,Urbana,Sin estudios,Desempleado,9,274.65,No
+908,41,Masculino,La Libertad,Urbana,Secundaria,Informal,29,1541.37,No
+909,58,Masculino,Ucayali,Rural,Universitario,Formal,27,1840.66,No
+910,64,Femenino,Ayacucho,Urbana,Sin estudios,Formal,26,1550.99,No
+911,49,Masculino,La Libertad,Urbana,Universitario,Desempleado,34,1332.9,No
+912,36,Masculino,Ucayali,Urbana,Universitario,Informal,41,896.36,No
+913,35,Femenino,Cusco,Rural,Secundaria,Formal,21,399.98,Sí
+914,33,Femenino,Arequipa,Urbana,Secundaria,Desempleado,22,1398.73,No
+915,58,Femenino,Lima,Urbana,Secundaria,Formal,8,1452.82,No
+916,64,Masculino,Arequipa,Urbana,Primaria,Formal,41,1011.02816432025,No
+917,24,Femenino,Cusco,Urbana,Secundaria,Desempleado,32,1366.78,No
+918,54,Femenino,Cusco,Urbana,Universitario,Informal,16,517.38,No
+919,61,Masculino,Arequipa,Urbana,Sin estudios,Desempleado,9,1355.69,No
+920,59,Masculino,Ucayali,Urbana,Técnico,Formal,42,831.77,No
+921,42,Masculino,La Libertad,Urbana,Secundaria,Formal,22,1407.89,No
+922,63,Femenino,Arequipa,Urbana,Técnico,Desempleado,35,2199.8351156034296,No
+923,23,Femenino,Lima,Rural,Secundaria,Formal,31,2713.37,No
+924,25,Femenino,La Libertad,Urbana,Técnico,Formal,8,1108.57,No
+925,22,Femenino,Ayacucho,Urbana,Primaria,Informal,32,944.59,No
+926,23,Femenino,Cusco,Rural,Técnico,Desempleado,3,2012.84,No
+927,53,Femenino,Cusco,Rural,Secundaria,Formal,45,1778.84,No
+928,21,Masculino,Arequipa,Urbana,Secundaria,Formal,28,268.32,No
+929,57,Masculino,Arequipa,Urbana,Técnico,Desempleado,7,394.61,No
+930,39,Masculino,Arequipa,Urbana,Técnico,Formal,9,981.89,No
+931,52,Masculino,Cusco,Urbana,Secundaria,Informal,17,1152.42,No
+932,42,Femenino,La Libertad,Urbana,Sin estudios,Formal,33,1550.54,No
+933,39,Femenino,Ayacucho,Rural,Universitario,Informal,30,1988.8246493133615,No
+934,55,Masculino,Arequipa,Urbana,Universitario,Informal,26,1293.52,No
+935,42,Femenino,Ayacucho,Rural,Universitario,Informal,19,658.61,No
+936,27,Femenino,Lima,Urbana,Secundaria,Informal,16,1294.61,Sí
+937,32,Masculino,Arequipa,Urbana,Primaria,Formal,8,1090.94,Sí
+938,52,Masculino,La Libertad,Urbana,Secundaria,Informal,39,641.22,No
+939,24,Masculino,Lima,Urbana,Universitario,Desempleado,10,134.29,No
+940,23,Masculino,Lima,Urbana,Técnico,Formal,42,125.53,No
+941,46,Masculino,Lima,Rural,Secundaria,Informal,8,2550.89,Sí
+942,38,Masculino,Arequipa,Rural,Secundaria,Desempleado,7,676.16,Sí
+943,53,Masculino,Ucayali,Rural,Secundaria,Formal,37,2071.08,No
+944,27,Masculino,Ayacucho,Urbana,Técnico,Formal,39,1259.87,No
+945,26,Femenino,Ucayali,Urbana,Secundaria,Formal,17,1119.29,No
+946,54,Masculino,Lima,Urbana,Secundaria,Desempleado,3,2278.23,No
+947,40,Masculino,Cusco,Urbana,Primaria,Informal,31,2019.47,No
+948,57,Femenino,Arequipa,Urbana,Secundaria,Formal,34,2317.63,Sí
+949,60,Femenino,Lima,Urbana,Primaria,Desempleado,23,645.29,Sí
+950,55,Masculino,Lima,Urbana,Secundaria,Informal,4,2151.07,No
+951,58,Femenino,Ucayali,Urbana,Primaria,Informal,11,1691.88,No
+952,41,Masculino,Cusco,Urbana,Técnico,Informal,46,347.2,No
+953,28,Femenino,Ucayali,Rural,Técnico,Desempleado,41,1925.83,No
+954,40,Masculino,Arequipa,Rural,Secundaria,Formal,40,437.79,No
+955,44,Masculino,La Libertad,Rural,Técnico,Desempleado,40,1272.54,No
+956,62,Femenino,Lima,Urbana,Técnico,Desempleado,32,2268.68,No
+957,30,Masculino,Ucayali,Urbana,Secundaria,Formal,36,358.85,No
+958,49,Masculino,Cusco,Urbana,Universitario,Formal,12,467.74,Sí
+959,23,Femenino,La Libertad,Urbana,Universitario,Formal,12,206.69659527087538,No
+960,18,Femenino,Ayacucho,Urbana,Primaria,Formal,22,1421.85,No
+961,42,Femenino,Ayacucho,Urbana,Técnico,Informal,28,1537.0,No
+962,48,Masculino,Ucayali,Rural,Primaria,Desempleado,30,2757.12,Sí
+963,59,Masculino,Ayacucho,Urbana,Secundaria,Desempleado,43,1427.04,No
+964,54,Masculino,Cusco,Urbana,Universitario,Informal,4,1020.49,Sí
+965,41,Masculino,Lima,Urbana,Secundaria,Informal,23,1397.68,No
+966,46,Femenino,Ayacucho,Urbana,Universitario,Formal,12,754.15,No
+967,50,Femenino,Cusco,Urbana,Técnico,Desempleado,30,2152.86,No
+968,49,Femenino,Ucayali,Urbana,Primaria,Formal,37,1642.44,No
+969,18,Femenino,Arequipa,Urbana,Secundaria,Formal,31,1220.73,No
+970,25,Femenino,La Libertad,Rural,Técnico,Informal,1,1592.26,Sí
+971,23,Masculino,Cusco,Urbana,Secundaria,Desempleado,19,945.07,No
+972,25,Femenino,Ucayali,Rural,Técnico,Desempleado,5,1322.12,No
+973,28,Femenino,Lima,Rural,Primaria,Formal,49,1346.62,No
+974,50,Masculino,La Libertad,Urbana,Secundaria,Desempleado,32,1529.54,No
+975,62,Masculino,La Libertad,Urbana,Universitario,Formal,1,1665.47,No
+976,27,Femenino,Lima,Urbana,Técnico,Formal,32,2132.09,Sí
+977,63,Masculino,Lima,Urbana,Técnico,Informal,20,2571.18,No
+978,51,Masculino,La Libertad,Urbana,Secundaria,Formal,14,880.84,No
+979,52,Masculino,Lima,Urbana,Secundaria,Informal,1,1462.16,No
+980,31,Masculino,Lima,Urbana,Primaria,Desempleado,30,436.65,Sí
+981,36,Femenino,Cusco,Urbana,Secundaria,Formal,9,1970.3,Sí
+982,23,Femenino,Cusco,Urbana,Universitario,Formal,31,2731.4,No
+983,46,Masculino,Ayacucho,Rural,Secundaria,Desempleado,26,947.92,No
+984,55,Femenino,Lima,Urbana,Universitario,Informal,29,1100.08,No
+985,38,Femenino,Arequipa,Urbana,Técnico,Informal,3,465.57,Sí
+986,59,Masculino,La Libertad,Rural,Universitario,Formal,18,1796.34,No
+987,42,Femenino,Ucayali,Rural,Secundaria,Informal,21,1235.87,No
+988,45,Femenino,La Libertad,Urbana,Secundaria,Desempleado,41,851.07,No
+989,54,Femenino,La Libertad,Urbana,Técnico,Formal,2,2217.2,Sí
+990,25,Masculino,La Libertad,Rural,Universitario,Formal,23,1188.79,Sí
+991,53,Femenino,La Libertad,Urbana,Primaria,Formal,42,1391.2,No
+992,58,Masculino,Cusco,Rural,Técnico,Desempleado,6,1232.27,No
+993,40,Masculino,Ayacucho,Rural,Primaria,Formal,30,1103.29,No
+994,38,Masculino,Ayacucho,Urbana,Técnico,Formal,36,2646.9357433918885,Sí
+995,31,Masculino,Cusco,Urbana,Secundaria,Informal,37,786.97,No
+996,39,Masculino,La Libertad,Urbana,Secundaria,Formal,41,905.84,Sí
+997,44,Masculino,Cusco,Urbana,Sin estudios,Formal,11,1612.35,No
+998,25,Masculino,Lima,Urbana,Primaria,Informal,36,1783.06,No
+999,58,Masculino,Ayacucho,Urbana,Universitario,Informal,4,1431.83,Sí
+1000,41,Femenino,La Libertad,Rural,Secundaria,Desempleado,25,748.99,No
+1001,19,Femenino,Ucayali,Urbana,Técnico,Formal,33,1386.18,No
+1002,56,Femenino,La Libertad,Rural,Técnico,Informal,49,1032.4,Sí
+1003,24,Femenino,Ucayali,Rural,Secundaria,Informal,2,1261.59,Sí
+1004,59,Masculino,Ayacucho,Urbana,Universitario,Informal,46,1442.87,No
+1005,37,Femenino,Lima,Rural,Técnico,Formal,40,1419.63,No
+1006,51,Femenino,Arequipa,Urbana,Secundaria,Informal,9,1474.44,Sí
+1007,28,Femenino,Ucayali,Urbana,Técnico,Formal,45,352.17,No
+1008,38,Masculino,La Libertad,Rural,Primaria,Formal,34,2218.11,No
+1009,25,Femenino,La Libertad,Urbana,Primaria,Formal,17,678.86,No
+1010,45,Masculino,Ucayali,Rural,Secundaria,Desempleado,25,1266.93,Sí
+1011,22,Femenino,Cusco,Rural,Técnico,Informal,17,1099.14,Sí
+1012,35,Masculino,Lima,Urbana,Técnico,Informal,31,1861.33,No
+1013,48,Masculino,La Libertad,Rural,Secundaria,Informal,4,1010.4,No
+1014,48,Femenino,Ucayali,Urbana,Universitario,Formal,16,1348.12,No
+1015,24,Femenino,Cusco,Urbana,Secundaria,Informal,47,479.13,No
+1016,19,Masculino,La Libertad,Urbana,Técnico,Informal,6,1178.49,No
+1017,61,Masculino,Cusco,Urbana,Universitario,Desempleado,30,1680.16,No
+1018,51,Masculino,Cusco,Urbana,Secundaria,Desempleado,3,366.6,Sí
+1019,51,Masculino,Cusco,Rural,Sin estudios,Informal,47,1221.66,No
+1020,26,Femenino,Cusco,Urbana,Secundaria,Informal,23,1342.12,No
+1021,59,Masculino,Ayacucho,Rural,Secundaria,Formal,18,1515.42,No
+1022,60,Femenino,Arequipa,Urbana,Universitario,Formal,13,1234.6,No
+1023,28,Femenino,Ucayali,Rural,Universitario,Informal,17,1542.65,No
+1024,48,Femenino,Arequipa,Urbana,Secundaria,Informal,26,649.82,Sí
+1025,54,Masculino,Arequipa,Urbana,Secundaria,Formal,7,3.83,No
+1026,23,Masculino,Ayacucho,Urbana,Secundaria,Formal,41,809.03,Sí
+1027,48,Femenino,La Libertad,Urbana,Secundaria,Informal,20,384.49,Sí
+1028,58,Femenino,Arequipa,Urbana,Secundaria,Formal,25,1575.69,Sí
+1029,39,Masculino,Ayacucho,Urbana,Primaria,Informal,48,1559.93,No
+1030,29,Masculino,Ayacucho,Urbana,Técnico,Formal,38,1602.1,No
+1031,44,Femenino,Arequipa,Rural,Secundaria,Formal,8,1314.9,Sí
+1032,35,Masculino,Ayacucho,Rural,Secundaria,Formal,49,1925.2,No
+1033,37,Masculino,Ucayali,Rural,Secundaria,Informal,15,969.43,No
+1034,25,Masculino,Arequipa,Urbana,Técnico,Informal,25,1656.7,Sí
+1035,58,Masculino,La Libertad,Urbana,Secundaria,Informal,9,1493.48,No
+1036,32,Femenino,La Libertad,Urbana,Primaria,Informal,22,2034.24,Sí
+1037,46,Masculino,Ucayali,Urbana,Secundaria,Informal,43,1162.46,Sí
+1038,53,Masculino,Lima,Rural,Secundaria,Informal,19,2199.22,No
+1039,64,Masculino,Lima,Rural,Sin estudios,Formal,49,1229.26,Sí
+1040,43,Femenino,Arequipa,Urbana,Universitario,Formal,6,1066.36,Sí
+1041,24,Femenino,Cusco,Urbana,Secundaria,Informal,16,1172.9,Sí
+1042,29,Masculino,Cusco,Rural,Secundaria,Formal,43,1465.7769622625124,Sí
+1043,28,Femenino,Cusco,Urbana,Primaria,Desempleado,21,640.79,No
+1044,57,Masculino,Ayacucho,Urbana,Secundaria,Informal,48,1071.74,No
+1045,30,Femenino,Lima,Urbana,Técnico,Informal,10,23.23,No
+1046,58,Masculino,La Libertad,Urbana,Secundaria,Formal,1,1640.15,No
+1047,27,Masculino,Lima,Urbana,Secundaria,Informal,8,1900.17,Sí
+1048,32,Masculino,Ucayali,Urbana,Sin estudios,Informal,43,708.44,No
+1049,21,Masculino,Cusco,Urbana,Secundaria,Formal,2,929.3,No
+1050,46,Femenino,La Libertad,Urbana,Secundaria,Informal,17,1794.29,Sí
+1051,45,Masculino,Arequipa,Rural,Universitario,Informal,10,289.0498481998209,No
+1052,64,Femenino,Cusco,Urbana,Secundaria,Formal,46,2041.04,Sí
+1053,28,Masculino,Cusco,Urbana,Universitario,Informal,8,1110.32,No
+1054,64,Femenino,Arequipa,Urbana,Secundaria,Informal,24,266.96,No
+1055,20,Masculino,Lima,Rural,Secundaria,Informal,1,1181.56,No
+1056,18,Masculino,Cusco,Urbana,Secundaria,Informal,39,1817.79,Sí
+1057,25,Masculino,La Libertad,Urbana,Secundaria,Informal,40,676.54,No
+1058,59,Femenino,La Libertad,Urbana,Técnico,Informal,12,1543.8,Sí
+1059,56,Femenino,Lima,Urbana,Secundaria,Informal,0,1609.95,No
+1060,54,Femenino,La Libertad,Urbana,Secundaria,Formal,34,2154.64,No
+1061,56,Masculino,La Libertad,Rural,Universitario,Desempleado,37,1792.11,No
+1062,35,Femenino,Ucayali,Urbana,Técnico,Desempleado,17,818.68,No
+1063,24,Masculino,Arequipa,Rural,Universitario,Desempleado,23,1369.69,No
+1064,18,Masculino,Ayacucho,Urbana,Técnico,Formal,45,1344.31,No
+1065,51,Masculino,Cusco,Rural,Secundaria,Informal,43,1024.98,Sí
+1066,45,Masculino,Ayacucho,Urbana,Técnico,Formal,13,1602.84,No
+1067,48,Femenino,Ayacucho,Urbana,Secundaria,Formal,29,1509.5208063980488,Sí
+1068,63,Femenino,Arequipa,Urbana,Universitario,Informal,29,1617.98,No
+1069,29,Masculino,Cusco,Rural,Secundaria,Formal,23,1924.61,No
+1070,60,Masculino,La Libertad,Urbana,Secundaria,Desempleado,27,1046.48,Sí
+1071,22,Masculino,Lima,Urbana,Universitario,Desempleado,43,1680.44,No
+1072,56,Femenino,Lima,Urbana,Universitario,Desempleado,41,499.8,No
+1073,64,Masculino,Ayacucho,Urbana,Primaria,Formal,23,642.29,No
+1074,64,Femenino,Ucayali,Urbana,Universitario,Formal,37,945.11,No
+1075,35,Masculino,La Libertad,Urbana,Técnico,Informal,3,1554.12,No
+1076,44,Masculino,Lima,Rural,Sin estudios,Formal,39,2430.58,Sí
+1077,61,Femenino,Ucayali,Urbana,Secundaria,Formal,2,679.9,No
+1078,64,Masculino,La Libertad,Urbana,Secundaria,Desempleado,39,2056.06,Sí
+1079,60,Femenino,Ucayali,Rural,Primaria,Formal,6,1038.21,Sí
+1080,61,Femenino,Lima,Rural,Técnico,Formal,49,577.47,No
+1081,36,Femenino,Ucayali,Urbana,Técnico,Informal,25,1305.19,No
+1082,29,Masculino,Ucayali,Urbana,Universitario,Formal,3,1005.87,No
+1083,33,Femenino,Ucayali,Urbana,Técnico,Formal,38,841.94,Sí
+1084,59,Masculino,La Libertad,Urbana,Secundaria,Formal,37,908.81,No
+1085,47,Masculino,Ayacucho,Urbana,Secundaria,Informal,6,1922.55,No
+1086,58,Masculino,Lima,Urbana,Técnico,Informal,6,524.86,No
+1087,39,Femenino,Ayacucho,Rural,Técnico,Informal,44,627.32,No
+1088,29,Masculino,Ayacucho,Urbana,Sin estudios,Informal,9,2276.24,Sí
+1089,33,Masculino,Ucayali,Urbana,Técnico,Informal,17,1485.38,Sí
+1090,61,Masculino,Cusco,Urbana,Técnico,Desempleado,25,724.48,No
+1091,18,Femenino,Lima,Urbana,Universitario,Formal,22,816.44,Sí
+1092,45,Masculino,Arequipa,Urbana,Técnico,Informal,16,1233.71,No
+1093,49,Femenino,Cusco,Urbana,Primaria,Formal,14,1371.0,No
+1094,46,Masculino,Cusco,Rural,Universitario,Formal,49,1332.61,Sí
+1095,21,Masculino,Ayacucho,Rural,Secundaria,Informal,37,1093.77,No
+1096,37,Femenino,Lima,Rural,Técnico,Desempleado,43,2034.51,No
+1097,32,Masculino,Arequipa,Rural,Secundaria,Formal,22,1179.68,Sí
+1098,37,Masculino,La Libertad,Urbana,Universitario,Informal,13,1430.59,Sí
+1099,41,Femenino,Lima,Urbana,Técnico,Formal,33,2159.41,No
+1100,34,Masculino,Cusco,Urbana,Técnico,Informal,30,1037.56,Sí
+1101,27,Masculino,Ayacucho,Urbana,Secundaria,Formal,49,1078.12,Sí
+1102,22,Masculino,Ayacucho,Urbana,Secundaria,Formal,2,1305.34,Sí
+1103,45,Femenino,Ucayali,Urbana,Secundaria,Desempleado,17,1482.11,No
+1104,57,Femenino,La Libertad,Rural,Técnico,Formal,47,1605.16,No
+1105,21,Femenino,Lima,Urbana,Secundaria,Formal,19,1093.77,No
+1106,41,Masculino,La Libertad,Urbana,Técnico,Desempleado,37,948.68,No
+1107,34,Masculino,Lima,Rural,Técnico,Formal,27,1362.51,No
+1108,21,Masculino,Ayacucho,Rural,Secundaria,Informal,1,2543.7,No
+1109,60,Masculino,Arequipa,Urbana,Secundaria,Informal,38,2487.43,No
+1110,37,Masculino,Lima,Urbana,Primaria,Informal,8,1490.55,No
+1111,40,Masculino,Lima,Urbana,Secundaria,Informal,24,259.69,No
+1112,60,Femenino,Ayacucho,Urbana,Secundaria,Formal,46,2593.51,No
+1113,46,Masculino,Lima,Urbana,Primaria,Informal,19,830.46,No
+1114,60,Femenino,Lima,Rural,Técnico,Informal,48,1586.75,Sí
+1115,48,Masculino,Lima,Urbana,Primaria,Informal,32,2166.85,No
+1116,56,Femenino,Ucayali,Rural,Secundaria,Formal,41,1795.6,No
+1117,42,Masculino,Ayacucho,Rural,Técnico,Informal,28,1703.32,No
+1118,44,Femenino,Lima,Urbana,Técnico,Informal,8,884.05,No
+1119,57,Masculino,La Libertad,Urbana,Secundaria,Formal,20,1204.23,Sí
+1120,54,Masculino,Ayacucho,Urbana,Sin estudios,Formal,43,1334.97,No
+1121,30,Femenino,Ucayali,Rural,Secundaria,Formal,1,1190.87,No
+1122,32,Femenino,Cusco,Urbana,Universitario,Formal,26,1027.11,No
+1123,18,Femenino,Ucayali,Rural,Secundaria,Formal,2,2334.28,No
+1124,34,Masculino,Arequipa,Urbana,Universitario,Formal,19,1914.78,Sí
+1125,40,Masculino,Cusco,Urbana,Universitario,Formal,34,1033.65,No
+1126,58,Femenino,Cusco,Rural,Secundaria,Informal,31,2109.3836969100676,Sí
+1127,40,Femenino,La Libertad,Rural,Técnico,Informal,41,1108.23,No
+1128,27,Masculino,Cusco,Rural,Secundaria,Desempleado,11,2040.6,No
+1129,35,Masculino,La Libertad,Urbana,Secundaria,Formal,11,2176.32,No
+1130,27,Femenino,Ayacucho,Rural,Secundaria,Informal,37,1257.69,No
+1131,19,Femenino,Ayacucho,Urbana,Secundaria,Informal,37,2710.24,No
+1132,53,Masculino,Ayacucho,Urbana,Secundaria,Formal,19,1091.97,No
+1133,28,Femenino,Cusco,Urbana,Secundaria,Informal,47,2330.53,No
+1134,59,Masculino,Lima,Rural,Universitario,Desempleado,3,601.79,No
+1135,27,Femenino,Ucayali,Urbana,Secundaria,Desempleado,26,1929.92,No
+1136,43,Femenino,Cusco,Urbana,Universitario,Formal,44,1135.8,Sí
+1137,48,Femenino,Cusco,Rural,Secundaria,Formal,16,635.34,No
+1138,47,Femenino,Arequipa,Urbana,Técnico,Informal,11,866.22,Sí
+1139,36,Masculino,Lima,Urbana,Primaria,Formal,15,932.14,No
+1140,60,Masculino,Arequipa,Urbana,Secundaria,Informal,3,1566.36,No
+1141,51,Masculino,Lima,Urbana,Secundaria,Formal,22,2049.5,Sí
+1142,27,Masculino,La Libertad,Urbana,Secundaria,Formal,15,1710.02,Sí
+1143,32,Femenino,Ucayali,Urbana,Secundaria,Formal,34,1225.9,No
+1144,41,Masculino,Lima,Rural,Secundaria,Formal,42,1604.44,No
+1145,48,Femenino,Ayacucho,Rural,Universitario,Formal,30,920.68,Sí
+1146,22,Femenino,Lima,Urbana,Secundaria,Formal,18,2714.25,No
+1147,51,Masculino,Cusco,Urbana,Universitario,Informal,20,421.98,No
+1148,51,Femenino,Lima,Rural,Universitario,Formal,27,1761.35,No
+1149,61,Femenino,Cusco,Urbana,Secundaria,Formal,35,1291.38,No
+1150,42,Femenino,Lima,Urbana,Técnico,Formal,10,1959.888919760098,No
+1151,59,Masculino,Lima,Urbana,Técnico,Desempleado,38,1447.47,Sí
+1152,50,Masculino,Lima,Urbana,Sin estudios,Formal,47,1193.87,No
+1153,61,Masculino,Arequipa,Urbana,Técnico,Informal,36,2445.06,No
+1154,27,Masculino,La Libertad,Urbana,Secundaria,Desempleado,31,762.85,No
+1155,26,Masculino,La Libertad,Urbana,Universitario,Informal,39,794.11,Sí
+1156,23,Masculino,Arequipa,Rural,Secundaria,Desempleado,12,1188.72,Sí
+1157,35,Femenino,Arequipa,Urbana,Técnico,Informal,0,1607.2,No
+1158,60,Masculino,Cusco,Urbana,Sin estudios,Formal,39,1143.49,No
+1159,58,Masculino,La Libertad,Urbana,Técnico,Informal,13,2058.01,No
+1160,38,Femenino,Ayacucho,Rural,Secundaria,Formal,37,1370.62,Sí
+1161,62,Masculino,Cusco,Rural,Secundaria,Informal,32,2770.29,Sí
+1162,61,Masculino,Ucayali,Rural,Primaria,Formal,38,772.64,No
+1163,38,Femenino,Ayacucho,Urbana,Primaria,Formal,40,1069.36,No
+1164,56,Masculino,La Libertad,Urbana,Técnico,Informal,33,1520.52,No
+1165,43,Masculino,Lima,Urbana,Técnico,Desempleado,28,1203.03,No
+1166,51,Masculino,Lima,Urbana,Secundaria,Desempleado,26,1656.76,No
+1167,31,Masculino,La Libertad,Urbana,Técnico,Informal,34,2210.7,No
+1168,37,Femenino,Cusco,Urbana,Técnico,Formal,14,509.58,Sí
+1169,46,Masculino,Arequipa,Rural,Primaria,Formal,35,1143.29,No
+1170,50,Femenino,Ucayali,Urbana,Técnico,Informal,23,913.12,No
+1171,33,Masculino,Ayacucho,Rural,Secundaria,Informal,46,1587.61,Sí
+1172,57,Masculino,Ayacucho,Urbana,Técnico,Informal,22,1285.86,Sí
+1173,61,Masculino,Cusco,Urbana,Técnico,Informal,14,1997.2813053682335,No
+1174,62,Femenino,Cusco,Urbana,Secundaria,Informal,12,986.26,No
+1175,31,Femenino,Ayacucho,Rural,Primaria,Informal,25,1356.59,Sí
+1176,25,Femenino,Lima,Urbana,Primaria,Formal,12,2381.94,Sí
+1177,48,Femenino,Ayacucho,Rural,Secundaria,Formal,12,1805.19,No
+1178,56,Masculino,Ucayali,Urbana,Técnico,Formal,20,1641.16,No
+1179,37,Femenino,Ayacucho,Rural,Secundaria,Formal,25,1443.58,No
+1180,32,Femenino,La Libertad,Urbana,Secundaria,Formal,46,2017.91,No
+1181,52,Masculino,Arequipa,Urbana,Técnico,Informal,24,2285.12,No
+1182,47,Femenino,Lima,Urbana,Primaria,Formal,10,1358.13,Sí
+1183,41,Masculino,Lima,Urbana,Técnico,Informal,48,1017.63,No
+1184,18,Masculino,Cusco,Urbana,Universitario,Formal,33,1542.83,No
+1185,59,Masculino,Cusco,Rural,Primaria,Formal,31,1893.93,Sí
+1186,62,Masculino,Arequipa,Urbana,Universitario,Formal,47,933.25,No
+1187,49,Femenino,Arequipa,Urbana,Secundaria,Desempleado,38,1188.74,Sí
+1188,18,Femenino,Ayacucho,Rural,Primaria,Desempleado,8,1292.75,Sí
+1189,27,Masculino,Lima,Urbana,Técnico,Desempleado,36,879.86,No
+1190,42,Femenino,Arequipa,Rural,Primaria,Desempleado,6,959.55,No
+1191,45,Femenino,Ucayali,Urbana,Primaria,Desempleado,48,315.51,Sí
+1192,45,Masculino,Ayacucho,Urbana,Secundaria,Informal,25,569.46,No
+1193,35,Femenino,La Libertad,Urbana,Secundaria,Informal,44,1257.74,No
+1194,27,Femenino,Lima,Urbana,Técnico,Formal,31,914.66,No
+1195,56,Masculino,Ayacucho,Urbana,Universitario,Desempleado,42,1900.55,No
+1196,63,Masculino,La Libertad,Urbana,Secundaria,Desempleado,10,1530.88,Sí
+1197,31,Masculino,Lima,Urbana,Universitario,Formal,38,849.26,Sí
+1198,56,Masculino,Ayacucho,Urbana,Secundaria,Formal,0,1232.44,No
+1199,41,Femenino,Ucayali,Urbana,Secundaria,Desempleado,30,1449.21,No
+1200,52,Femenino,Ucayali,Rural,Secundaria,Informal,34,1260.02,No
+1201,33,Masculino,Ucayali,Urbana,Secundaria,Informal,30,601.85,No
+1202,53,Femenino,Arequipa,Urbana,Técnico,Formal,4,18.17,No
+1203,46,Femenino,Arequipa,Urbana,Universitario,Informal,24,1984.37,No
+1204,56,Masculino,Ucayali,Urbana,Técnico,Informal,14,853.23,No
+1205,53,Masculino,Ucayali,Rural,Técnico,Informal,48,1794.97,Sí
+1206,27,Femenino,Lima,Urbana,Primaria,Formal,18,1093.33,No
+1207,38,Femenino,Lima,Urbana,Técnico,Formal,21,1356.09,No
+1208,36,Masculino,Lima,Urbana,Técnico,Formal,11,1136.65,No
+1209,50,Masculino,La Libertad,Urbana,Primaria,Formal,38,1502.14,No
+1210,45,Masculino,Ayacucho,Urbana,Técnico,Desempleado,49,709.03,No
+1211,36,Femenino,Ayacucho,Urbana,Técnico,Informal,13,2184.91,No
+1212,56,Femenino,Ayacucho,Urbana,Secundaria,Formal,43,2288.88,Sí
+1213,64,Femenino,Ucayali,Rural,Técnico,Informal,49,462.99,Sí
+1214,32,Femenino,Lima,Urbana,Universitario,Informal,40,794.44,No
+1215,36,Femenino,La Libertad,Urbana,Secundaria,Desempleado,13,475.32,No
+1216,25,Masculino,Arequipa,Urbana,Universitario,Formal,31,1570.08,Sí
+1217,58,Femenino,Cusco,Urbana,Secundaria,Formal,43,1056.1481471428951,No
+1218,36,Femenino,Ayacucho,Rural,Secundaria,Informal,41,830.96,No
+1219,22,Femenino,La Libertad,Rural,Primaria,Informal,10,1499.13,No
+1220,25,Masculino,Arequipa,Urbana,Secundaria,Formal,48,1290.8,No
+1221,53,Masculino,Ucayali,Urbana,Primaria,Formal,19,1356.74,No
+1222,25,Masculino,Cusco,Urbana,Universitario,Informal,12,1247.33,No
+1223,45,Masculino,Arequipa,Urbana,Técnico,Informal,6,1010.79,No
+1224,41,Masculino,Ayacucho,Urbana,Secundaria,Desempleado,11,2262.18,No
+1225,28,Femenino,La Libertad,Urbana,Secundaria,Formal,8,1314.1,No
+1226,29,Masculino,La Libertad,Rural,Primaria,Desempleado,8,931.71,No
+1227,63,Femenino,Ucayali,Urbana,Universitario,Informal,46,887.35,No
+1228,59,Femenino,Arequipa,Urbana,Secundaria,Informal,23,119.47,No
+1229,22,Masculino,La Libertad,Rural,Secundaria,Informal,17,575.25,No
+1230,30,Femenino,Arequipa,Urbana,Técnico,Informal,40,934.41,No
+1231,62,Femenino,Ayacucho,Rural,Primaria,Informal,33,1616.12,Sí
+1232,41,Masculino,La Libertad,Rural,Secundaria,Informal,31,1248.96,Sí
+1233,32,Femenino,Ucayali,Urbana,Secundaria,Desempleado,3,1867.83,No
+1234,60,Masculino,La Libertad,Rural,Primaria,Desempleado,38,233.25,Sí
+1235,22,Femenino,La Libertad,Rural,Secundaria,Formal,18,831.64,No
+1236,23,Femenino,Cusco,Urbana,Primaria,Formal,25,1028.66,Sí
+1237,48,Masculino,Arequipa,Urbana,Secundaria,Informal,5,2674.31,No
+1238,45,Femenino,La Libertad,Urbana,Secundaria,Formal,26,491.89,No
+1239,58,Masculino,Ayacucho,Urbana,Secundaria,Desempleado,27,1308.98,No
+1240,58,Masculino,Cusco,Rural,Técnico,Informal,37,863.47,No
+1241,32,Femenino,La Libertad,Urbana,Universitario,Informal,14,1645.42,Sí
+1242,36,Masculino,Cusco,Urbana,Universitario,Informal,39,1937.04,No
+1243,60,Masculino,Ucayali,Rural,Técnico,Informal,4,1405.35,No
+1244,29,Femenino,Ucayali,Rural,Secundaria,Informal,48,2191.97,Sí
+1245,50,Masculino,Arequipa,Rural,Secundaria,Informal,13,2119.92,No
+1246,45,Femenino,Ayacucho,Urbana,Técnico,Desempleado,19,1449.58,Sí
+1247,31,Femenino,Cusco,Urbana,Universitario,Formal,4,2011.41,No
+1248,45,Femenino,Lima,Rural,Secundaria,Desempleado,44,2117.4238839520594,No
+1249,32,Femenino,La Libertad,Rural,Secundaria,Formal,8,972.44,No
+1250,55,Masculino,La Libertad,Rural,Sin estudios,Informal,6,812.17,Sí
+1251,43,Masculino,Cusco,Urbana,Universitario,Informal,8,2258.22,No
+1252,62,Masculino,Ayacucho,Rural,Universitario,Desempleado,37,1375.38,Sí
+1253,22,Masculino,Lima,Urbana,Sin estudios,Desempleado,16,2246.51,No
+1254,31,Masculino,Ucayali,Urbana,Secundaria,Desempleado,35,1731.2,No
+1255,42,Femenino,Ayacucho,Urbana,Universitario,Formal,46,324.94,No
+1256,33,Masculino,La Libertad,Rural,Secundaria,Desempleado,40,1838.16,Sí
+1257,43,Femenino,Lima,Urbana,Primaria,Desempleado,36,594.99,No
+1258,54,Femenino,Lima,Urbana,Universitario,Informal,17,987.36,Sí
+1259,34,Femenino,Arequipa,Urbana,Secundaria,Informal,23,1861.83,Sí
+1260,44,Masculino,Cusco,Rural,Universitario,Desempleado,41,1432.210390787769,Sí
+1261,33,Femenino,Ucayali,Rural,Universitario,Informal,0,1180.43,No
+1262,30,Masculino,Ayacucho,Urbana,Técnico,Formal,1,1054.81,No
+1263,20,Femenino,La Libertad,Urbana,Secundaria,Formal,42,2884.02,No
+1264,40,Masculino,Cusco,Urbana,Secundaria,Informal,47,964.23,No
+1265,54,Masculino,Ucayali,Urbana,Secundaria,Informal,6,1420.0,Sí
+1266,35,Femenino,La Libertad,Urbana,Universitario,Informal,32,1172.93,No
+1267,39,Femenino,Lima,Urbana,Universitario,Formal,38,1115.32,No
+1268,63,Masculino,Cusco,Urbana,Técnico,Informal,11,1693.37,No
+1269,62,Masculino,Ucayali,Urbana,Técnico,Formal,8,1421.59,No
+1270,30,Masculino,Ucayali,Urbana,Universitario,Formal,25,1235.34,Sí
+1271,26,Masculino,Ucayali,Urbana,Secundaria,Informal,11,2424.69,No
+1272,50,Masculino,Lima,Rural,Primaria,Formal,16,794.56,Sí
+1273,46,Femenino,Ayacucho,Rural,Técnico,Desempleado,7,361.25,No
+1274,60,Masculino,Arequipa,Urbana,Universitario,Formal,35,848.59,No
+1275,60,Femenino,Cusco,Urbana,Universitario,Informal,7,1845.06,No
+1276,32,Femenino,Cusco,Urbana,Universitario,Desempleado,13,1972.62,Sí
+1277,62,Masculino,La Libertad,Rural,Universitario,Formal,20,1404.64,No
+1278,20,Femenino,Cusco,Urbana,Universitario,Informal,12,2079.54,No
+1279,36,Masculino,Cusco,Urbana,Primaria,Informal,10,920.27,Sí
+1280,62,Femenino,Ayacucho,Urbana,Universitario,Desempleado,31,1096.16,No
+1281,43,Masculino,Ucayali,Urbana,Técnico,Desempleado,47,2362.16,No
+1282,21,Femenino,Lima,Urbana,Secundaria,Desempleado,8,1521.67,Sí
+1283,59,Masculino,Ucayali,Rural,Secundaria,Formal,14,2157.02,No
+1284,22,Masculino,Ayacucho,Rural,Secundaria,Desempleado,36,1834.67,Sí
+1285,56,Femenino,Lima,Urbana,Técnico,Formal,13,1934.79,No
+1286,20,Masculino,Lima,Urbana,Universitario,Formal,25,505.44,No
+1287,58,Masculino,Ayacucho,Urbana,Técnico,Desempleado,23,1739.88,No
+1288,34,Femenino,Cusco,Urbana,Sin estudios,Desempleado,5,819.22,Sí
+1289,62,Masculino,Arequipa,Rural,Técnico,Formal,19,1530.54,No
+1290,54,Masculino,Lima,Urbana,Técnico,Desempleado,46,1666.1,No
+1291,54,Femenino,Lima,Rural,Secundaria,Formal,49,2247.82,No
+1292,34,Masculino,Ayacucho,Rural,Técnico,Informal,44,490.7,No
+1293,52,Masculino,Cusco,Rural,Universitario,Desempleado,5,2124.35,No
+1294,32,Masculino,Arequipa,Urbana,Primaria,Formal,46,128.65,No
+1295,18,Femenino,Ucayali,Urbana,Secundaria,Desempleado,31,1217.33,Sí
+1296,38,Femenino,Cusco,Urbana,Técnico,Informal,39,1259.7,Sí
+1297,50,Femenino,Cusco,Urbana,Secundaria,Formal,2,1561.88,Sí
+1298,19,Masculino,Ayacucho,Urbana,Primaria,Informal,40,819.77,No
+1299,50,Femenino,Arequipa,Rural,Sin estudios,Desempleado,46,1142.6,No
+1300,44,Masculino,Lima,Urbana,Secundaria,Formal,3,1114.07,No
+1301,48,Femenino,Ayacucho,Urbana,Técnico,Formal,32,391.82,Sí
+1302,18,Femenino,Ayacucho,Urbana,Secundaria,Informal,10,1347.76,No
+1303,38,Femenino,Ucayali,Urbana,Secundaria,Formal,49,1306.96,Sí
+1304,52,Femenino,Arequipa,Urbana,Secundaria,Informal,6,1998.32,Sí
+1305,18,Femenino,La Libertad,Urbana,Primaria,Formal,12,641.29,No
+1306,38,Masculino,Cusco,Urbana,Secundaria,Desempleado,38,1236.72,No
+1307,23,Femenino,Cusco,Rural,Técnico,Formal,24,679.97,No
+1308,32,Masculino,Arequipa,Urbana,Técnico,Desempleado,11,2734.04,Sí
+1309,22,Femenino,Ucayali,Urbana,Sin estudios,Informal,30,1785.21,No
+1310,24,Femenino,Cusco,Urbana,Universitario,Formal,25,2025.99,Sí
+1311,49,Femenino,Cusco,Urbana,Técnico,Informal,3,671.78,Sí
+1312,41,Masculino,Lima,Urbana,Técnico,Formal,16,2216.35,No
+1313,29,Masculino,La Libertad,Urbana,Universitario,Desempleado,9,1168.8,No
+1314,25,Femenino,Cusco,Urbana,Técnico,Formal,45,600.1,Sí
+1315,53,Masculino,Arequipa,Urbana,Primaria,Informal,30,301.52,No
+1316,52,Masculino,La Libertad,Urbana,Secundaria,Formal,36,745.04,No
+1317,45,Masculino,Cusco,Urbana,Secundaria,Formal,25,1841.05,No
+1318,61,Femenino,Arequipa,Urbana,Universitario,Desempleado,32,1036.4,No
+1319,49,Femenino,Lima,Urbana,Técnico,Informal,3,1037.72,No
+1320,37,Masculino,Arequipa,Urbana,Universitario,Informal,5,2128.8,Sí
+1321,43,Femenino,Lima,Urbana,Técnico,Informal,6,1153.68,No
+1322,50,Masculino,Cusco,Urbana,Técnico,Desempleado,45,1690.09,Sí
+1323,39,Masculino,Cusco,Urbana,Secundaria,Formal,23,555.48,No
+1324,58,Femenino,Ayacucho,Urbana,Secundaria,Formal,37,1173.93,No
+1325,51,Masculino,La Libertad,Urbana,Primaria,Formal,14,1708.34,No
+1326,35,Masculino,Ucayali,Rural,Primaria,Informal,8,1101.62,No
+1327,39,Femenino,Ayacucho,Rural,Secundaria,Formal,16,1682.11,No
+1328,48,Masculino,Arequipa,Rural,Técnico,Informal,7,500.16,No
+1329,47,Femenino,Lima,Rural,Técnico,Informal,43,804.03,No
+1330,23,Femenino,Cusco,Urbana,Universitario,Formal,10,860.79,Sí
+1331,29,Masculino,Arequipa,Urbana,Universitario,Desempleado,48,1012.61,No
+1332,28,Masculino,Cusco,Urbana,Primaria,Formal,33,1670.36,Sí
+1333,53,Femenino,Ucayali,Rural,Primaria,Formal,21,1023.65,No
+1334,27,Masculino,Ucayali,Urbana,Sin estudios,Formal,27,1953.72,No
+1335,28,Masculino,Ayacucho,Rural,Universitario,Formal,8,1391.5,Sí
+1336,42,Masculino,La Libertad,Rural,Universitario,Formal,10,1670.72,No
+1337,63,Masculino,Cusco,Urbana,Secundaria,Formal,40,2699.76,No
+1338,57,Femenino,Arequipa,Rural,Primaria,Formal,41,1135.97,No
+1339,61,Masculino,Cusco,Urbana,Secundaria,Formal,25,1211.16,Sí
+1340,25,Femenino,La Libertad,Urbana,Primaria,Desempleado,4,2462.71,Sí
+1341,25,Femenino,Cusco,Urbana,Secundaria,Informal,39,1440.7,No
+1342,59,Masculino,Ucayali,Urbana,Técnico,Formal,44,1838.16,No
+1343,44,Femenino,Lima,Urbana,Secundaria,Informal,25,1011.85,No
+1344,37,Femenino,Cusco,Urbana,Técnico,Informal,39,730.63,No
+1345,26,Masculino,Cusco,Rural,Secundaria,Desempleado,25,1976.34,No
+1346,27,Masculino,Ucayali,Urbana,Técnico,Informal,9,1031.33,No
+1347,22,Masculino,La Libertad,Urbana,Secundaria,Informal,10,74.63,No
+1348,39,Femenino,Lima,Urbana,Técnico,Informal,19,672.16,Sí
+1349,59,Femenino,La Libertad,Urbana,Universitario,Formal,37,1417.19,Sí
+1350,55,Femenino,La Libertad,Urbana,Secundaria,Desempleado,38,509.58,Sí
