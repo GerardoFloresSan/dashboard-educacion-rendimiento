@@ -212,7 +212,8 @@ st.markdown(
 # ============================================================
 # 3. CONSTANTES DEL PROYECTO
 # ============================================================
-DATA_PATH = Path("data") / "Equipo5_EducacionRendimiento.csv"
+BASE_DIR = Path(__file__).resolve().parent
+DATA_PATH = BASE_DIR / "data" / "Equipo5_EducacionRendimiento.csv"
 
 REQUIRED_COLUMNS = [
     "ID_Persona",
